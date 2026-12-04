@@ -40,6 +40,22 @@ body {
     padding: 8px;
 }
 
+#footer {
+    border-top: solid 1px #62370D;
+    background-image: url("footer.jpg");
+    text-align: center;
+    font-size: 12px;
+    height: 40px; /* 48-8=40 */
+    padding-top: 8px;
+}
+a {text-decoration: none;
+    color: #000000;
+}
+a:hover{color:blue;
+}
+
+a
+
 @font-face {
   font-family: 'BBH Hegarty';
   font-style: normal;
