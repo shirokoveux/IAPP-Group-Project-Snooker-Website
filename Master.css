@@ -1,7 +1,13 @@
 body {
     font-family: Verdana;
-    background-color: #999999;
+    background-color: #eeeeee;
     margin: 0;
+}
+
+#container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 #header {
@@ -18,7 +24,6 @@ body {
 
 .logo img {
     height: 40px;
-    display: block;
 }
 
 #nav {
@@ -40,26 +45,70 @@ body {
     padding: 8px;
 }
 
-#footer {
-    border-top: solid 1px #62370D;
-    background-image: url("footer.jpg");
+#content {
+    flex: 1;
+}
+
+.homepage {
+    height: 450px;
+    background-image: url("Background.jpeg");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    padding-left: 40px;
+    color: white;
+}
+
+.homepage-text {
+    width: 500px;
+}
+
+.homepage h1 {
+    font-size: 55px;
+    line-height: 1;
+}
+
+.aboutus-button {
+    background-color: white;
+    color: black;
+    padding: 10px 15px;
+    text-decoration: none;
+}
+
+.introduction {
+    background-color: #eeeeee;
     text-align: center;
-    font-size: 12px;
-    height: 40px; /* 48-8=40 */
-    padding-top: 8px;
-}
-a {text-decoration: none;
-    color: #000000;
-}
-a:hover{color:blue;
+    padding: 30px;
 }
 
-a
+.introduction p {
+    line-height: 1.5;
+}
 
-@font-face {
-  font-family: 'BBH Hegarty';
-  font-style: normal;
-  font-weight: 400;
-  src: url(https://fonts.gstatic.com/s/bbhhegarty/v1/yYLt0hbb_dvjg8talgb5vAHW8NY.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    width: 250px;
+    padding: 15px;
+}
+
+.card a {
+    color: blue;
+    text-decoration: underline;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 10px;
 }
