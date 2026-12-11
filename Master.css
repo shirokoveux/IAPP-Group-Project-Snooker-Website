@@ -112,3 +112,10 @@ body {
     text-align: center;
     padding: 10px;
 }
+
+a {text-decoration: none;
+    color: #000000;
+}
+a:hover{color:blue;
+}
+
