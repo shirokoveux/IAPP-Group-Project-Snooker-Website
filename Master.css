@@ -125,4 +125,7 @@ a:hover{color:blue;
   font-style: normal;
 }
 
-
+    #nav a {
+        font-family: 'WSTpockets', Verdana, sans-serif;
+        font-size: 18px; 
+    }
