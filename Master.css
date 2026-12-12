@@ -7,7 +7,7 @@
 
 body {
     font-family: Verdana;
-    background-color: #eeeeee;
+    background-color: black;
     margin: 0;
 }
 
@@ -18,7 +18,7 @@ body {
 }
 
 #header {
-    background-color: #000000;
+    background-color: black;
     height: 80px;
     display: flex;
     align-items: center;
@@ -39,32 +39,33 @@ body {
     gap: 20px;
 }
 
-#nav a {
-    color: white;
-    text-decoration: none;
-}
-
-#nav input {
-    padding: 8px;
-}
-
+#nav input,
 #nav button {
     padding: 8px;
 }
 
-#content {
-    flex: 1;
+a {
+    color: white;
+    text-decoration: none;
 }
 
-.homepage {
-    height: 450px;
+a:hover {
+    color: #D4AF37;
+}
+
+#content {
+    flex: 1;
     background-image: url("Background.jpeg");
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
+}
 
+.homepage {
+    min-height: 70vh;
     display: flex;
     align-items: center;
-    padding-left: 40px;
+    padding: 40px;
     color: white;
 }
 
@@ -72,22 +73,44 @@ body {
     width: 500px;
 }
 
-.homepage h1 {
+.welcome {
+    color: #D4AF37;
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+
+.club-title {
+    font-family: Impact, Haettenschweiler, sans-serif;
+    color: #f4d9b6;
     font-size: 55px;
-    line-height: 1;
+    line-height: 1.1;
+    margin: 0;
 }
 
 .aboutus-button {
+    display: inline-block;
     background-color: white;
     color: black;
     padding: 10px 15px;
-    text-decoration: none;
+    margin-top: 10px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.aboutus-button:hover {
+    background-color: #D4AF37;
+    color: black;
 }
 
 .introduction {
-    background-color: #eeeeee;
+    background-color: rgba(0, 0, 0, 0.65);
+    color: white;
     text-align: center;
-    padding: 30px;
+    padding: 40px 30px;
+}
+
+.introduction h2 {
+    color: #D4AF37;
 }
 
 .introduction p {
@@ -97,28 +120,49 @@ body {
 .cards {
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
     gap: 20px;
 }
 
 .card {
-    background-color: white;
+    background-color: rgba(0, 0, 0, 0.75);
+    color: white;
     width: 250px;
-    padding: 15px;
+    padding: 20px;
+    border-radius: 8px;
 }
 
 .card a {
-    color: blue;
-    text-decoration: underline;
+    color: #D4AF37;
     font-weight: bold;
-    cursor: pointer;
+    text-decoration: underline;
+}
+
+.card a:hover {
+    color: white;
 }
 
 #footer {
-    background-color: #333333;
+    background-color: black;
     color: white;
     text-align: center;
-    padding: 10px;
+    padding: 8px 20px;
+    font-size: 12px;
 }
+
+#footer table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#footer td {
+    padding: 3px;
+}
+
+#footer p {
+    margin: 5px 0;
+}
+
 
 a {text-decoration: none;
     color: #ffffff;
