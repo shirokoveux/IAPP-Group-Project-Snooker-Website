@@ -1,60 +1,63 @@
-body {
-    font-family: Verdana;
+body{
+    font-family: Verdana, sans-serif;
     background-color: black;
     margin: 0;
 }
 
-#container {
+#container{
     min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
 
-#header {
-    background-color: black;
+#header{
     height: 80px;
     display: flex;
     align-items: center;
     padding: 0 30px;
 }
 
-.logo {
+.logo{
     margin-right: auto;
 }
 
-.logo img {
+.logo img{
     height: 40px;
 }
 
-#nav {
+#nav{
     display: flex;
     align-items: center;
     gap: 20px;
 }
 
 #nav input,
-#nav button {
+#nav button{
     padding: 8px;
 }
 
-a {
+a{
     color: white;
     text-decoration: none;
 }
 
-a:hover {
+a:hover{
     color: #D4AF37;
 }
 
-#content {
+#content{
     flex: 1;
-    background-image: url("Background.jpeg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
 
-.homepage {
+/*HOMEPAGE*/
+#content.homepage-page{
+    background-image: url("Background.jpeg");
+}
+
+.homepage{
     min-height: 70vh;
     display: flex;
     align-items: center;
@@ -62,17 +65,17 @@ a:hover {
     color: white;
 }
 
-.homepage-text {
+.homepage-text{
     width: 500px;
 }
 
-.welcome {
+.welcome{
     color: #D4AF37;
     font-size: 20px;
     letter-spacing: 3px;
 }
 
-.club-title {
+.club-title{
     font-family: Impact, Haettenschweiler, sans-serif;
     color: #f4d9b6;
     font-size: 55px;
@@ -80,7 +83,7 @@ a:hover {
     margin: 0;
 }
 
-.aboutus-button {
+.aboutus-button{
     display: inline-block;
     background-color: white;
     color: black;
@@ -90,34 +93,34 @@ a:hover {
     font-weight: bold;
 }
 
-.aboutus-button:hover {
-    background-color: #D4AF37;
+.aboutus-button:hover{
+    background-color:white;
     color: black;
 }
 
-.introduction {
+.introduction{
     background-color: rgba(0, 0, 0, 0.65);
     color: white;
     text-align: center;
     padding: 40px 30px;
 }
 
-.introduction h2 {
+.introduction h2{
     color: #D4AF37;
 }
 
-.introduction p {
+.introduction p{
     line-height: 1.5;
 }
 
-.cards {
+.cards{
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     gap: 20px;
 }
 
-.card {
+.card{
     background-color: rgba(0, 0, 0, 0.75);
     color: white;
     width: 250px;
@@ -125,33 +128,181 @@ a:hover {
     border-radius: 8px;
 }
 
-.card a {
+.card a{
     color: #D4AF37;
     font-weight: bold;
     text-decoration: underline;
 }
 
-.card a:hover {
+.card a:hover{
     color: white;
 }
 
-#footer {
-    background-color: black;
+/*ABOUT US PAGE*/
+/*BANNER*/
+.about-banner{
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    padding: 40px 10.5%;
+    box-sizing: border-box;
+    background-image:
+        linear-gradient(rgba(0,30,25,0.7), rgba(0,20,15,0.7)),
+        url("aboutusBg.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.about-banner-text{
+    max-width: 1050px;
+}
+
+.about-banner .about-label{
+    color: #D4AF37;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.about-banner h1{
+    font-family: Georgia, serif;
+    font-size: 60px;
+    font-weight: normal;
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.about-banner p{
+    font-family: Georgia, serif;
+    font-size: 20px;
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+
+/*BANNER BUTTONS*/
+.about-buttons{
+    margin-top: 30px;
+}
+
+.about-button{
+    display: inline-block;
+    background-color: #D4AF37;
+    color: black;
+    padding: 15px 30px;
+    margin-right: 10px;
+    margin-top: 10px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.second-button{
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+}
+
+.about-button:hover{
+    background-color: white;
+    color: black;
+}
+
+/*OUR STORY*/
+.about-story{
+    background-color: #111111;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 50px 10%;
+}
+
+.about-story img{
+    width: 40%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.about-story-text{
+    flex: 1;
+}
+
+.about-story h2{
+    color: #D4AF37;
+}
+
+.about-story p{
+    line-height: 1.8;
+}
+
+/*MISSION AND VISION*/
+.about-info{
+    background-color: #222222;
+    color: white;
+    padding: 45px 8%;
+}
+
+.about-info h2{
+    color: #D4AF37;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.about-values{
+    display: flex;
+    gap: 25px;
+}
+
+.about-value{
+    background-color: #111111;
+    border: 1px solid #D4AF37;
+    border-radius: 8px;
+    padding: 25px;
+    flex: 1;
+}
+
+.about-value h3{
+    color: #D4AF37;
+    font-size: 16px;
+}
+
+.about-value h4{
+    font-family: Georgia, serif;
+    font-size: 23px;
+    line-height: 1.4;
+}
+
+.about-value p{
+    line-height: 1.7;
+}
+
+/*JOIN US*/
+.about-join{
+    background-color: #111111;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.about-join h2{
+    color: #D4AF37;
+}
+
+.about-join p{
+    line-height: 1.5;
+}
+
+/*FOOTER*/
+#footer{
     color: white;
     text-align: center;
     padding: 8px 20px;
     font-size: 12px;
 }
 
-#footer table {
+#footer table{
     width: 100%;
-    border-collapse: collapse;
-}
-
-#footer td {
-    padding: 3px;
-}
-
-#footer p {
-    margin: 5px 0;
 }
