@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link href="Master.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+    <div id="container">
+        <div id="header">
+
+            <a href="Homepage.html" class="logo">
+                <img src="ASC Logo.png" alt="Logo">
+            </a>
+
+            <div id="nav">
+                <a href="Homepage.html">Home</a>
+                <a href="AboutUs.html">About Us</a>
+                <a href="ContactUs.html">Contact Us</a>
+
+                <input type="text" placeholder="Search...">
+                <button>Search</button>
+                
+            </div>
+        </div>
+
+        <div id="content" class="aboutus-page">
+            <div class="about-banner">
+                <div class="about-banner-text">     
+                    <p class="about-label">
+                        ABOUT APU SNOOKER CLUB
+                    </p>
+                    <h1>
+                        Discover the Art of Snooker.<br>
+                        No Skills? Skill Issue.
+                    </h1>   
+                    <p>
+                        APU Snooker Club brings together students
+                        who share a passion for snooker. Whether
+                        you are a beginner or an experienced player,
+                        everyone is welcome!
+                    </p>  
+                    <p>
+                        Join us to enjoy the game, improve your
+                        skills and create new memories with
+                        fellow snooker enthusiasts.
+                    </p>
+                    
+                    <div class="about-buttons">
+                        <a href="#our-story" class="about-button">
+                            LEARN MORE
+                        </a>
+                        <a href="ContactUs.html" class="about-button second-button">
+                            CONTACT US
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-story" id="our-story">
+                <img src="snooker1.jpg" alt="Snooker Table">
+                <div class="about-story-text">                   
+                    <h2>OUR STORY</h2>
+                    <p>
+                        APU Snooker Club is a student community
+                        that brings together people who share
+                        an interest in snooker.
+                    </p>
+                    <p>
+                        We aim to create a welcoming environment
+                        where students can enjoy the game,
+                        develop their skills and connect with
+                        others who share the same passion.
+                    </p>
+
+                </div>
+            </div>
+            
+            <div class="about-info">
+                <h2>OUR MISSION &amp; VISION</h2>
+                <div class="about-values">
+                    <div class="about-value">
+                        <h3>OUR MISSION</h3>
+                        <h4>Making Snooker Welcoming for Everyone</h4>
+                        <p>
+                            Our mission is to create a friendly and
+                            welcoming environment where students
+                            can learn, practise and enjoy snooker.
+                            We aim to help members improve their
+                            skills, build confidence and develop
+                            good sportsmanship.
+                        </p>
+
+                    </div>
+                    
+                    <div class="about-value">
+                        <h3>OUR VISION</h3>                      
+                        <h4>Building a Passionate Snooker Community</h4>
+                        <p>
+                            Our vision is to build a strong snooker
+                            community at APU where students can
+                            connect through their passion for the
+                            game. We hope to inspire more students
+                            to discover snooker and enjoy the
+                            experience together.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+            <div class="about-join">
+                <h2>READY TO HIT SOME BALLS?</h2>
+                <p>
+                    Miss the shot? Blame the table :)
+                </p>
+                <a href="RegistrationForm.html" class="about-button">
+                    JOIN US!
+                </a>
+                
+            </div>
+        </div>
+
+        <div id="footer">
+            <table>
+                <tr>
+                    <td><a href="Homepage.html">Home</a></td>
+                    <td><a href="AboutUs.html">About Us</a></td>
+                    <td><a href="Login.html">Login / Sign up</a></td>
+                </tr>
+                <tr>
+                    <td><a href="ContactUs.html">Contact Us</a></td>
+                    <td><a href="Members.html">Members</a></td>
+                    <td><a href="FAQ.html">FAQ</a></td>
+                </tr>
+                <tr>
+                    <td><a href="Announcements.html">Announcements</a></td>
+                    <td><a href="Classes.html">Classes</a></td>
+                    <td><a href="Membership.html">Membership</a></td>
+                </tr>
+                <tr>
+                    <td><a href="Events.html">Events</a></td>
+                    <td><a href="Shop.html">Shop</a></td>
+                    <td><a href="History.html">History</a></td>
+                </tr>
+            </table>
+
+            <p>Break Your Limits</p>
+            <p>© 2026 APU Snooker Club, All Rights Reserved</p>
+
+        </div>
+    </div>
+    
+</body>
+</html>
