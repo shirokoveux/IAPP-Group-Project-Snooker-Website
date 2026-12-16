@@ -1,291 +1,192 @@
-@font-face{
-    font-family: 'WSTpockets';
-    src: url('WSTpockets_2.otf') format('opentype');
-    font-weight: normal;
-    font-style: normal;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Index</title>
+    <link href="Homepage.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="container">
+    <div id="header">
+        <a href="index.html" class="logo">
+            <img src="ASC Logo.png">
+        </a>
 
-body{
-    font-family: Verdana, sans-serif;
-    background-color: #000000;
-    margin: 0;
-}
+        <div id="nav">
+            <a href="index.html">Home</a>
+            <div class="dropdown">
+                <a href="AboutUs.html">About Us</a>
+                <div class="dropdown-menu">
+                    <a href="Rules.html">Rules</a>
+                    <a href="Equipment.html">Equipments</a>
+                    <a href="Gallery.html">Gallery</a>
+                    <a href="FAQ.html">FAQ</a>
+                </div>
+            </div>
 
-#container{
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-}
+            <div class="dropdown">
+                <a href="Classes.html">Classes</a>
+                <div class="dropdown-menu">
+                    <a href="Levels.html">Levels</a>
+                    <a href="Timetable.html">Timetable</a>
+                    <a href="Booking.html">Booking</a>
+                </div>
+            </div>
 
-/*Header*/
-#header{
-    background-color: #152B1E;
-    height: 80px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 30px;
-    border-bottom: 1px solid #D4AF37;
-}
+            <div class="dropdown">
+                <a href="Events.html">Events</a>
+                <div class="dropdown-menu">
+                    <a href="Announcements.html">Announcements</a>
+                    <a href="SubEvent1.html">Sub-event 1</a>
+                    <a href="SubEvent2.html">Sub-event 2</a>
+                    <a href="SubEvent3.html">Sub-event 3</a>
+                </div>
+            </div>
 
-/*Logo*/
-.logo img{
-    height: 45px;
-}
+            <div class="dropdown">
+                <a href="Membership.html">Membership</a>
+                <div class="dropdown-menu">
+                    <a href="Registration.html">Registration Form</a>
+                </div>
+            </div>
 
-/*Navigation*/
-#nav{
-    display: flex;
-    align-items: center;
-    gap: 25px;
-}
+            <div class="dropdown">
+                <a href="ContactUs.html">Contact Us</a>
+                <div class="dropdown-menu">
+                    <a href="Enquiry.html">Enquiry</a>
+                    <a href="Feedback.html">Feedback</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+        <div id="content">
+            <div class="homepage">
+                <div class="homepage-text">
+                    <p class="slide-up" style="font-family: 'WSTpockets', sans-serif; color: #D4AF37; letter-spacing: 5px; font-size: 24px; margin-bottom: 8px; padding-left: 40px;">
+                        WELCOME TO
+                    </p>
+                    <h1 class="slide-up" style="font-family: 'WSTpockets', sans-serif; color: #f4d9b6; letter-spacing: 5px; font-size: 70px; line-height: 1.06; margin-top: 0; margin-bottom: 15px; padding-left: 40px; text-shadow: 2px 4px 10px rgba(0,0,0,0.8);">
+                        APU'S<br>
+                        SNOOKER<br>
+                        CLUB
+                    </h1>
+                    <p class="slide-up" style="color: #D4AF37; font-size: 18px; letter-spacing: 1px; margin-bottom: 25px; padding-left: 40px; text-shadow: 1px 2px 6px rgba(0,0,0,0.8);">
+                        Play Better. Blame the Table.
+                    </p>
+                    <div style="padding-left: 40px;">
+                        <a href="AboutUs.html" class="aboutus-button slide-up">
+                            About Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="introduction">
+            <h2 class="slide-up" style="color: #D4AF37;" >DISCOVER OUR CLUB</h2>
+            <p class="slide-up" style="color: #D4AF37;">
+                Welcome to APU Snooker Club!
+                A place where students can enjoy snooker,
+                improve their skills and meet new friends.
+            </p>
+            
+            <div class="cards">
 
-#nav a{
-    font-family: Verdana, sans-serif;
-    color: #D4AF37;
-    text-decoration: none;
-    font-size: 15px;
-    font-weight: bold;
-}
+                <div class="card slide-up">
+                    <h3 style="color:#cccccc" >About Us</h3>
+                    <p style="color:#cccccc">
+                         Learn more about our cluband our activities.
+                    </p>
 
-#nav a:hover{
-    color: white;
-}
+                    <a href="AboutUs.html">Learn More</a>
+                </div>
+                
+                <div class="card slide-up">
+                    
+                    <h3 style="color:#cccccc">Events</h3>
+                    <p style="color:#cccccc">
+                        Find out about our upcoming
+                        snooker events.
+                    </p>
+                    
+                    <a href="Events.html">View Events</a>
+                </div>
+                
+                <div class="card slide-up">
+                    
+                    <h3 style="color:#cccccc">Membership</h3>
+                    <p style="color:#cccccc">
+                        Explore our membership plans
+                        and benefits.
+                    </p>
+                    <a href="Membership.html">View Membership</a>
+                </div>
+            </div>
+        </div>
+    </div>
 
-/*Dropdown*/
-.dropdown {
-    position: relative;
-}
+<div id="footer" class="footer">
+    <div class="footer-column footer-brand">
+        <h2><span class="gold">●</span> APU SNOOKER CLUB</h2>
+        <p>
+            Snooker | Community | Sports
+        </p>
+        <p>
+            Bringing students together through
+            passion, friendship and the game
+            of snooker.
+        </p>
+    </div>
 
-.dropdown-menu{
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    background-color: #152B1E;
-    min-width: 180px;
-    border: 1px solid #D4AF37;
-    z-index: 10;
-}
+    <div class="footer-column">
+        <h3>QUICK LINKS</h3>
+        <a href="Homepage.html">Home</a>
+        <a href="AboutUs.html">About Us</a>
+        <a href="Membership.html">Membership</a>
+        <a href="Events.html">Events</a>
+        <a href="Announcements.html">Announcements</a>
+    </div>
 
-.dropdown-menu a{
-    display: block;
-    padding: 12px;
-}
+    <div class="footer-column">
+        <h3>CLUB</h3>
+        <a href="Membership.html">Join Us</a>
+        <a href="Members.html">Members</a>
+        <a href="Classes.html">Classes</a>
+        <a href="Shop.html">Shop</a>
+        <a href="FAQ.html">FAQ</a>
+    </div>
 
-.dropdown-menu a:hover{
-    background-color: #D4AF37;
-    color: #152B1E;
-}
+    <div class="footer-column">
+        <h3>CONTACT</h3>
+        <p>
+            <span class="gold">✉</span>
+            <a href="ContactUs.html">Contact Us</a>
+        </p>
+        <p>
+            <span class="gold">◆</span>
+            Asia Pacific University
+        </p>
+        <p>
+            <span class="gold">●</span>
+            Kuala Lumpur, Malaysia
+        </p>
+    </div>
+</div>
+<div class="footer-bottom">
+    <p>Break Your Limits</p>
+    <p>© 2026 APU Snooker Club. All Rights Reserved.</p>
+</div>
+<script>
+        window.addEventListener("DOMContentLoaded", function () {
+            const heroItems = document.querySelectorAll(".homepage .slide-up, .introduction .slide-up");
 
-/*Show Dropdown*/
-.dropdown:hover .dropdown-menu{
-    display: block;
-}
-
-/*Content*/
-#content{
-    display: block;
-    width: 100%;
-    flex: 1;
-}
-
-/*Homepage*/
-.homepage{
-    height: 700px;
-    background-image: url("Background.jpeg");
-    background-size: cover;
-    background-position: center;
-
-    display: flex;
-    align-items: center;
-    padding-left: 40px;
-    color: white;
-}
-
-.class-homepage{
-    min-height: 550px;
-    background-image: linear-gradient(rgba(9, 20, 14, 0.55), rgba(9, 20, 14, 0.55)), url("prabal-kumar-_w189E1ebDc-unsplash.jpg");
-    background-size: cover;
-    background-position: center;
-    border-radius: 10px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 40px 25px;
-    color: white;
-}
-
-.class-hero-text{
-    max-width: 720px;
-}
-
-.homepage-text{
-    width: 500px;
-}
-
-.homepage h1{
-    font-size: 55px;
-    line-height: 1;
-}
-
-/*About Us Button*/
-.aboutus-button{
-    display: inline-block;
-    background-color: #D4AF37;
-    color: #000000;
-    font-weight: bold;
-    padding: 12px 28px;
-    border-radius: 25px;
-    border: none;
-}
-
-.aboutus-button:hover{
-    background-color: #152B1E;
-}
-
-/*Introduction*/
-.introduction{
-    clear: both;
-    width: 100%;
-    box-sizing: border-box;
-    background-color: #152B1E;
-    text-align: center;
-    padding: 40px 30px;
-    border-bottom: 1px solid #D4AF37;
-}
-
-.introduction p{
-    line-height: 1.5;
-}
-
-/*Cards*/
-.cards{
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    border-radius: 10px;
-    padding: 25px;
-    background-color: #152B1E;
-}
-
-.card{
-    width: 250px;
-    border: 1px solid rgba(212, 175, 55, 0.5);
-    border-radius: 10px;
-    padding: 25px;
-    background-color: #09140e;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-.card:hover{
-    background-color: #152B1E;
-}
-
-.card a{
-    color: #D4AF37;
-    text-decoration: underline;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.card a.aboutus-button{
-    margin-top: auto;
-    color: #09140e;
-    text-decoration: none;
-}
-
-/*Footer*/
-.footer{
-    background-color: #050505;
-    color: white;
-    border-top: 1px solid #292929;
-    padding: 60px 7% 20px;
-    display: grid;
-    grid-template-columns: 1.3fr 1fr 1fr 1fr;
-    gap: 40px;
-}
-
-.footer-column h2{
-    font-family: Impact, sans-serif;
-    font-size: 24px;
-    letter-spacing: 1px;
-}
-
-.footer-column h2 span{
-    color: #D4AF37;
-}
-
-.footer-column h3{
-    color: #D4AF37;
-    font-size: 13px;
-    letter-spacing: 2px;
-    margin-bottom: 25px;
-}
-
-.footer-column p,
-.footer-column a{
-    color: #999;
-    font-size: 12px;
-    line-height: 1.9;
-    text-decoration: none;
-}
-
-.footer-column a{
-    display: block;
-    margin-bottom: 8px;
-}
-
-.footer-column a:hover{
-    color: #D4AF37;
-}
-
-.footer-about p{
-    max-width: 280px;
-}
-
-.footer-bottom{
-    background-color: #050505;
-    border-top: 1px solid #292929;
-    text-align: center;
-    padding-top: 20px;
-    margin-top: 0;
-}
-
-.footer-bottom p{
-    color: #666;
-    font-size: 11px;
-}
-
-/*General Links*/
-a{
-    text-decoration: none;
-    color: #D4AF37;
-}
-
-a:hover{
-    color: #D4AF37;
-}
-
-/*Font*/
-.bbh-hegarty-regular{
-    font-family: "BBH Hegarty", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-}
-
-/*Slide Up Animation*/
-.slide-up{
-    opacity: 0;
-    transform: translateY(25px);
-    transition: opacity 0.7s ease-out, transform 0.7s ease-out;
-}
-
-.slide-up.is-visible{
-    opacity: 1;
-    transform: translateY(0);
-}
+            heroItems.forEach(function (el, index) {
+                setTimeout(function () {
+                    el.classList.add("is-visible");
+                }, index * 200);
+            });
+        });
+    </script>
+</body>
+</html>
