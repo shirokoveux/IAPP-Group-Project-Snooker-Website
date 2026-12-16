@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking - APU Snooker Club</title>
+    <link href="master.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <div id="container">
+       
+        <div id="header">
+            <a href="index.html" class="logo">
+                <img src="ASC Logo.png" alt="Logo">
+            </a>
+
+            <div id="nav">
+                <a href="index.html">Home</a>
+                <a href="AboutUs.html">About Us</a>
+                <a href="Classes.html">Classes</a>
+                <a href="ContactUs.html">Contact Us</a>
+                <input type="text" placeholder="Search...">
+                <button>Search</button>
+            </div>
+        </div>
+
+        <div class="bryan-subnav">
+            <span style="color: #cccccc; margin-right: 10px;">Pages:</span>
+            <a href="classes.html" class="bryan-nav-btn">1. Classes Overview</a>
+            <a href="sublevel.html" class="bryan-nav-btn">2. Level</a>
+            <a href="timetable.html" class="bryan-nav-btn">3. Timetable</a>
+            <a href="booking.html" class="bryan-nav-btn">4. Booking</a>
+        </div>
+
+        <div class="bryan-content">
+            <div class="bryan-booking-hero">
+                <div class="bryan-hero-text">
+                    <p class="slide-up" style="color: #D4AF37; letter-spacing: 3px;">RESERVE YOUR TRAINING SLOT</p>
+                    <h2 class="slide-up" style="color: #f4d9b6; font-size: 36px;">CLASS BOOKING</h2>
+                    <p class="slide-up" style="color: #cccccc; max-width: 650px; margin: 0 auto 40px auto;">
+                        Book your spot for Level 1, Level 2, or Level 3 coaching sessions at the APU Snooker Lounge. Small groups (max 4 students per table) are confirmed on a first-come, first-served basis.
+                    </p>
+                    <hr>
+
+                    <h2 class="slide-up" style="color: #D4AF37;">BOOKING FORM</h2>
+                    <p class="slide-up" style="color: #cccccc; margin-bottom: 30px;">
+                        Fill in your APU student details and preferred session below.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 预约表单卡片 -->
+            <div class="bryan-booking-box slide-up">
+                <form class="bryan-form" onsubmit="handleBryanBooking(event)">
+                    <div class="bryan-form-row">
+                        <div class="bryan-form-group">
+                            <label for="bryan-name">Full Name</label>
+                            <input type="text" id="bryan-name" placeholder="e.g. Bryan Tan" required>
+                        </div>
+                        <div class="bryan-form-group">
+                            <label for="bryan-tp">APU Student ID (TP Number)</label>
+                            <input type="text" id="bryan-tp" placeholder="e.g. TP071234" required>
+                        </div>
+                    </div>
+
+                    <div class="bryan-form-row">
+                        <div class="bryan-form-group">
+                            <label for="bryan-email">Mail</label>
+                            <input type="email" id="bryan-email" placeholder="e.g. tp071234@mail.apu.edu.my" required>
+                        </div>
+                        <div class="bryan-form-group">
+                            <label for="bryan-phone">Phone Number</label>
+                            <input type="tel" id="bryan-phone" placeholder="e.g. 012-345 6789" required>
+                        </div>
+                    </div>
+
+                    <div class="bryan-form-row">
+                        <div class="bryan-form-group">
+                            <label for="bryan-level">Course Level</label>
+                            <select id="bryan-level" required>
+                                <option value="">-- Select Level --</option>
+                                <option value="Level 1 - Beginner (RM 60/month)">Level 1 • Beginner (RM 60 / month)</option>
+                                <option value="Level 2 - Intermediate (RM 80/month)">Level 2 • Intermediate (RM 80 / month)</option>
+                                <option value="Level 3 - Advanced (RM 100/month)">Level 3 • Advanced (RM 100 / month)</option>
+                            </select>
+                        </div>
+                        <div class="bryan-form-group">
+                            <label for="bryan-session">Preferred Day &amp; Time</label>
+                            <select id="bryan-session" required>
+                                <option value="">-- Select Session --</option>
+                                <option value="Monday (6:00 PM - 8:00 PM)">Monday • 6:00 PM - 8:00 PM (Level 1)</option>
+                                <option value="Wednesday (6:00 PM - 8:00 PM)">Wednesday • 6:00 PM - 8:00 PM (Level 2)</option>
+                                <option value="Friday (5:00 PM - 7:00 PM)">Friday • 5:00 PM - 7:00 PM (Level 3)</option>
+                                <option value="Saturday (10:00 AM - 12:00 PM)">Saturday • 10:00 AM - 12:00 PM (Level 1)</option>
+                                <option value="Sunday (2:00 PM - 4:00 PM)">Sunday • 2:00 PM - 4:00 PM (Open Practice)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                         <div class="bryan-form-group">
+                             <label for="bryan-table-type">Snooker Table Selection (Club Cue Included)</label>
+                             <select id="bryan-table-type">
+                              <option value="Standard Table (Included)">Standard Table — Club Cue Provided (Included)</option>
+                              <option value="VIP Match Table (+RM 15/session)">VIP Match Table (Star Table &amp; Pro Cloth) — (+RM 15)</option>
+                          </select>
+                      </div>
+
+                    <div class="bryan-form-group">
+                        <label for="bryan-notes">Notes / Experience (Optional)</label>
+                        <textarea id="bryan-notes" rows="4" placeholder="Tell us about your snooker experience or any questions..."></textarea>
+                    </div>
+
+                    <button type="submit" class="bryan-submit-btn">Confirm Booking</button>
+
+                    <p id="bryan-booking-msg" class="bryan-booking-msg"></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="footer">
+        <table class="footer-table">
+            <tr>
+                <th>CONTACT US</th>
+                <th>CLUB INFO</th>
+                <th>CLASSES &amp; EVENTS</th>
+                <th>MEMBERSHIP &amp; FAQ</th>
+            </tr>
+            <tr>
+                <td>Asia Pacific University</td>
+                <td><a href="Homepage.html">Home</a></td>
+                <td><a href="Classes.html">Classes</a></td>
+                <td><a href="Membership.html">Membership</a></td>
+            </tr>
+            <tr>
+                <td>Tel: 012-345-6789</td>
+                <td><a href="Aboutus.html">About Us</a></td>
+                <td><a href="Events.html">Events</a></td>
+                <td><a href="Registration.html">Registration Form</a></td>
+            </tr>
+            <tr>
+                <td>Email: info@apdsnooker.my</td>
+                <td><a href="Rules.html">Rules</a></td>
+                <td><a href="Announcements.html">Announcements</a></td>
+                <td><a href="Feedback.html">Feedback</a></td>
+            </tr>
+            <tr>
+                <td><a href="Contactus.html">Contact Us</a></td>
+                <td><a href="Equipment.html">Equipment &amp; Attire</a></td>
+                <td><a href="Gallery.html">Gallery</a></td>
+                <td><a href="FAQ.html">FAQ</a></td>
+            </tr>
+        </table>
+
+        <div class="footer-bottom">
+            <p class="footer-tagline">Break Your Limits</p>
+            <p class="footer-copy">© 2026 APU Snooker Club, All Rights Reserved</p>
+        </div>
+    </div>
+
+    <script>
+        window.addEventListener("DOMContentLoaded", function () {
+            const items = document.querySelectorAll(".slide-up");
+            items.forEach(function (el, index) {
+                setTimeout(function () {
+                    el.classList.add("is-visible");
+                }, index * 160);
+            });
+        });
+
+        function handleBryanBooking(event) {
+            event.preventDefault();
+            const name = document.getElementById("bryan-name").value;
+            const level = document.getElementById("bryan-level").value;
+            const session = document.getElementById("bryan-session").value;
+            const msg = document.getElementById("bryan-booking-msg");
+
+            msg.textContent = "Booking submitted for " + name + " (" + level + " • " + session + "). See you at the APU Snooker Lounge!";
+            event.target.reset();
+        }
+    </script>
+</body>
+</html>
