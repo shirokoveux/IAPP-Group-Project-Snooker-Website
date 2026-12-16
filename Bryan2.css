@@ -1,0 +1,93 @@
+/* Bryan - Leaderboard */
+.bryan-leaderboard-hero {
+    min-height: 360px;
+    background-image:
+    linear-gradient(rgba(9, 20, 14, 0.65), rgba(9, 20, 14, 0.72)),
+    url("photo-1535066925810-38b22c6b8255.avif");
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 25px;
+    color: white;
+}
+
+.bryan-podium-grid {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 24px;
+    max-width: 980px;
+    margin: 35px auto 20px auto;
+    flex-wrap: wrap;
+}
+
+.bryan-podium-card {
+    flex: 1;
+    min-width: 260px;
+    background-color: #09140e;
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    border-radius: 10px;
+    padding: 25px 22px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.bryan-rank-1 {
+    border: 2px solid #D4AF37;
+    padding-top: 34px;
+    padding-bottom: 34px;
+}
+
+.bryan-rank-2,
+.bryan-rank-3 {
+    border-color: rgba(212, 175, 55, 0.45);
+}
+
+.bryan-stat-line {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(212, 175, 55, 0.25);
+    font-size: 14px;
+    color: #D4AF37;
+}
+
+.bryan-leaderboard-box {
+    max-width: 980px;
+    margin: 20px auto 0 auto;
+    background-color: #09140e;
+    border: 1px solid rgba(212, 175, 55, 0.5);
+    border-radius: 10px;
+    padding: 25px;
+    overflow-x: auto;
+}
+
+.bryan-leaderboard-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    color: #ffffff;
+}
+
+.bryan-leaderboard-table th {
+    color: #D4AF37;
+    font-size: 13px;
+    letter-spacing: 1px;
+    padding: 14px 12px;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.5);
+}
+
+.bryan-leaderboard-table td {
+    padding: 14px 12px;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.18);
+    font-size: 14px;
+}
+
+.bryan-leaderboard-table tr:last-child td {
+    border-bottom: none;
+}
