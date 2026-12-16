@@ -11,25 +11,62 @@
 </head>
 
 <body>
-
 <div id="container">
-
-    <!-- HEADER -->
     <div id="header">
-
         <a href="index.html" class="logo">
-            <img src="ASC Logo.png" alt="APU Snooker Club Logo">
+            <img src="ASC Logo.png">
         </a>
 
         <div id="nav">
             <a href="index.html">Home</a>
-            <a href="AboutUs.html">About Us</a>
-            <a href="ContactUs.html">Contact Us</a>
+            <div class="dropdown">
+                <a href="AboutUs.html">About Us</a>
+                <div class="dropdown-menu">
+                    <a href="Rules.html">Rules</a>
+                    <a href="Equipment.html">Equipments</a>
+                    <a href="Gallery.html">Gallery</a>
+                    <a href="FAQ.html">FAQ</a>
+                </div>
+            </div>
 
-            <input type="text" placeholder="Search...">
-            <button>Search</button>
+            <div class="dropdown">
+                <a href="Classes.html">Classes</a>
+                <div class="dropdown-menu">
+                    <a href="Levels.html">Levels</a>
+                    <a href="Timetable.html">Timetable</a>
+                    <a href="Booking.html">Booking</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <a href="Events.html">Events</a>
+                <div class="dropdown-menu">
+                    <a href="Announcements.html">Announcements</a>
+                    <a href="SubEvent1.html">Sub-event 1</a>
+                    <a href="SubEvent2.html">Sub-event 2</a>
+                    <a href="SubEvent3.html">Sub-event 3</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <a href="Membership.html">Membership</a>
+                <div class="dropdown-menu">
+                    <a href="Registration.html">Registration Form</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <a href="ContactUs.html">Contact Us</a>
+                <div class="dropdown-menu">
+                    <a href="Enquiry.html">Enquiry</a>
+                    <a href="Feedback.html">Feedback</a>
+                </div>
+            </div>
         </div>
-
+        <form id="searchForm" onsubmit="searchPage(event)">
+            <input type="text" id="searchInput" placeholder="Search pages...">
+            <button type="submit">Search</button>
+        </form>
     </div>
 
     <!-- CONTENT -->
