@@ -83,6 +83,41 @@ body{
     display: block;
 }
 
+/*Search Bar*/
+#searchForm {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#searchInput{
+    width: 140px;
+    height: 32px;
+    padding: 0 10px;
+    border: 1px solid #D4AF37;
+    border-radius: 4px;
+    outline: none;
+    font-family: Verdana, sans-serif;
+    font-size: 12px;
+}
+
+#searchForm button{
+    height: 34px;
+    padding: 0 12px;
+    background-color: #D4AF37;
+    color: #152B1E;
+    border: none;
+    border-radius: 4px;
+    font-family: Verdana, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#searchForm button:hover{
+    background-color: white;
+}
+
 /*Content*/
 #content{
     display: block;
