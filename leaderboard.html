@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboard - APU Snooker Club</title>
+    <link href="master.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <div id="container">
+
+        <div id="header">
+            <a href="index.html" class="logo">
+                <img src="ASC Logo.png" alt="Logo">
+            </a>
+
+            <div id="nav">
+                <a href="index.html">Home</a>
+                <a href="AboutUs.html">About Us</a>
+                <a href="classes.html">Classes</a>
+                <a href="ContactUs.html">Contact Us</a>
+                <input type="text" placeholder="Search...">
+                <button>Search</button>
+            </div>
+        </div>
+
+        <div class="bryan-subnav">
+            <span style="color: #cccccc; margin-right: 10px;">Pages:</span>
+            <a href="classes.html" class="bryan-nav-btn">1. Classes Overview</a>
+            <a href="sublevel.html" class="bryan-nav-btn">2. Level</a>
+            <a href="timetable.html" class="bryan-nav-btn">3. Timetable</a>
+            <a href="booking.html" class="bryan-nav-btn">4. Booking</a>
+            <a href="leaderboard.html" class="bryan-nav-btn">5. Leaderboard</a>
+        </div>
+
+        <div class="bryan-content">
+            <div class="bryan-leaderboard-hero">
+                <div class="bryan-hero-text">
+                    <p class="slide-up" style="color: #D4AF37; letter-spacing: 3px;">SEMESTER 1 STANDINGS &amp; HIGH BREAKS</p>
+                    <h2 class="slide-up" style="color: #f4d9b6; font-size: 36px;">CLUB LEADERBOARD</h2>
+                    <p class="slide-up" style="color: #cccccc; max-width: 650px; margin: 0 auto 40px auto;">
+                        Official rankings and highest breaks recorded during APU Snooker Club league matches and coaching sessions at the APU Snooker Lounge.
+                    </p>
+                    <hr>
+
+                    <h2 class="slide-up" style="color: #D4AF37;">TOP 3 PODIUM</h2>
+                    <p class="slide-up" style="color: #cccccc; margin-bottom: 30px;">
+                        Leading players across our club divisions this semester.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 前三名领奖台卡片 -->
+            <div class="bryan-podium-grid">
+                <div class="bryan-podium-card bryan-rank-2 slide-up">
+                    <span class="bryan-badge">RANK #2 • SILVER</span>
+                    <h3 style="color: #f4d9b6;">Marcus</h3>
+                    <p style="color: #cccccc;">TP072189 • Intermediate Division</p>
+                    <div class="bryan-stat-line">
+                        <span>Points: <strong>1,280 pts</strong></span>
+                        <span>High Break: <strong>54</strong></span>
+                    </div>
+                </div>
+
+                <div class="bryan-podium-card bryan-rank-1 slide-up">
+                    <span class="bryan-badge">RANK #1 • GOLD</span>
+                    <h3 style="color: #D4AF37;">Apayan</h3>
+                    <p style="color: #cccccc;">TP070412 • Advanced Division</p>
+                    <div class="bryan-stat-line">
+                        <span>Points: <strong>1,540 pts</strong></span>
+                        <span>High Break: <strong>78</strong></span>
+                    </div>
+                </div>
+
+                <div class="bryan-podium-card bryan-rank-3 slide-up">
+                    <span class="bryan-badge">RANK #3 • BRONZE</span>
+                    <h3 style="color: #f4d9b6;">Ben</h3>
+                    <p style="color: #cccccc;">TP073508 • Intermediate Division</p>
+                    <div class="bryan-stat-line">
+                        <span>Points: <strong>1,110 pts</strong></span>
+                        <span>High Break: <strong>46</strong></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 分组筛选按钮 -->
+            <div class="bryan-filter-bar slide-up">
+                <button type="button" class="bryan-filter-btn active" onclick="filterBryanLeaderboard('all', this)">All Divisions</button>
+                <button type="button" class="bryan-filter-btn" onclick="filterBryanLeaderboard('advanced', this)">Advanced</button>
+                <button type="button" class="bryan-filter-btn" onclick="filterBryanLeaderboard('intermediate', this)">Intermediate</button>
+                <button type="button" class="bryan-filter-btn" onclick="filterBryanLeaderboard('beginner', this)">Beginner</button>
+            </div>
+
+            <!-- 完整积分榜表格 -->
+            <div class="bryan-leaderboard-box slide-up">
+                <table class="bryan-leaderboard-table">
+                    <tr>
+                        <th>POS</th>
+                        <th>PLAYER</th>
+                        <th>TP ID</th>
+                        <th>DIVISION</th>
+                        <th>W - L</th>
+                        <th>HIGH BREAK</th>
+                        <th>POINTS</th>
+                    </tr>
+                    <tr class="bryan-lb-row" data-division="advanced">
+                        <td><strong>#1</strong></td>
+                        <td>Sean lim</td>
+                        <td>TP070412</td>
+                        <td><span class="bryan-badge">Advanced</span></td>
+                        <td>12 - 1</td>
+                        <td><strong>78</strong></td>
+                        <td><strong>1,540</strong></td>
+                    </tr>
+                    <tr class="bryan-lb-row" data-division="intermediate">
+                        <td><strong>#2</strong></td>
+                        <td>Carlson</td>
+                        <td>TP072189</td>
+                        <td><span class="bryan-badge">Intermediate</span></td>
+                        <td>10 - 2</td>
+                        <td><strong>54</strong></td>
+                        <td><strong>1,280</strong></td>
+                    </tr>
+                    <tr class="bryan-lb-row" data-division="intermediate">
+                        <td><strong>#3</strong></td>
+                        <td>Shehab</td>
+                        <td>TP073508</td>
+                        <td><span class="bryan-badge">Intermediate</span></td>
+                        <td>9 - 3</td>
+                        <td><strong>46</strong></td>
+                        <td><strong>1,110</strong></td>
+                    </tr>
+                    <tr class="bryan-lb-row" data-division="advanced">
+                        <td><strong>#4</strong></td>
+                        <td>Jun Xiang</td>
+                        <td>TP071094</td>
+                        <td><span class="bryan-badge">Advanced</span></td>
+                        <td>8 - 4</td>
+                        <td><strong>62</strong></td>
+                        <td><strong>1,050</strong></td>
+                    </tr>
+                    <tr class="bryan-lb-row" data-division="beginner">
+                        <td><strong>#5</strong></td>
+                        <td>Boon Fung</td>
+                        <td>TP074821</td>
+                        <td><span class="bryan-badge">Beginner</span></td>
+                        <td>7 - 3</td>
+                        <td><strong>28</strong></td>
+                        <td><strong>890</strong></td>
+                    </tr>
+                    <tr class="bryan-lb-row" data-division="beginner">
+                        <td><strong>#6</strong></td>
+                        <td>Fasil ahmed</td>
+                        <td>TP075116</td>
+                        <td><span class="bryan-badge">Beginner</span></td>
+                        <td>6 - 4</td>
+                        <td><strong>24</strong></td>
+                        <td><strong>760</strong></td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div id="footer">
+        <table class="footer-table">
+            <tr>
+                <th>CONTACT US</th>
+                <th>CLUB INFO</th>
+                <th>CLASSES &amp; EVENTS</th>
+                <th>MEMBERSHIP &amp; FAQ</th>
+            </tr>
+            <tr>
+                <td>Asia Pacific University</td>
+                <td><a href="Homepage.html">Home</a></td>
+                <td><a href="classes.html">Classes</a></td>
+                <td><a href="Membership.html">Membership</a></td>
+            </tr>
+            <tr>
+                <td>Tel: 012-345-6789</td>
+                <td><a href="Aboutus.html">About Us</a></td>
+                <td><a href="Events.html">Events</a></td>
+                <td><a href="Registration.html">Registration Form</a></td>
+            </tr>
+            <tr>
+                <td>Email: info@apdsnooker.my</td>
+                <td><a href="Rules.html">Rules</a></td>
+                <td><a href="Announcements.html">Announcements</a></td>
+                <td><a href="Feedback.html">Feedback</a></td>
+            </tr>
+            <tr>
+                <td><a href="Contactus.html">Contact Us</a></td>
+                <td><a href="Equipment.html">Equipment &amp; Attire</a></td>
+                <td><a href="Gallery.html">Gallery</a></td>
+                <td><a href="FAQ.html">FAQ</a></td>
+            </tr>
+        </table>
+
+        <div class="footer-bottom">
+            <p class="footer-tagline">Break Your Limits</p>
+            <p class="footer-copy">© 2026 APU Snooker Club, All Rights Reserved</p>
+        </div>
+    </div>
+
+    <script>
+        window.addEventListener("DOMContentLoaded", function () {
+            const items = document.querySelectorAll(".slide-up");
+            items.forEach(function (el, index) {
+                setTimeout(function () {
+                    el.classList.add("is-visible");
+                }, index * 160);
+            });
+        });
+
+        function filterBryanLeaderboard(division, clickedBtn) {
+            const buttons = document.querySelectorAll(".bryan-filter-btn");
+            buttons.forEach(function (btn) {
+                btn.classList.remove("active");
+            });
+            clickedBtn.classList.add("active");
+
+            const rows = document.querySelectorAll(".bryan-lb-row");
+            rows.forEach(function (row) {
+                if (division === "all" || row.getAttribute("data-division") === division) {
+                    row.style.display = "";
+                } else {
+                    row.style.display = "none";
+                }
+            });
+        }
+    </script>
+</body>
+</html>
