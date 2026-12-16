@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership Registration | APU Snooker Club</title>
+
+    <link href="Master.css" rel="stylesheet" type="text/css">
+    <link href="Marcus.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+
+<div id="container">
+
+    <!-- HEADER -->
+    <div id="header">
+
+        <a href="index.html" class="logo">
+            <img src="ASC Logo.png" alt="APU Snooker Club Logo">
+        </a>
+
+        <div id="nav">
+            <a href="index.html">Home</a>
+            <a href="AboutUs.html">About Us</a>
+            <a href="ContactUs.html">Contact Us</a>
+
+            <input type="text" placeholder="Search...">
+            <button>Search</button>
+        </div>
+
+    </div>
+
+    <!-- CONTENT -->
+    <div id="content" class="registration-page">
+
+
+            <!-- REGISTRATION FORM -->
+           <!-- REGISTRATION FORM -->
+<div class="registration-form-card">
+
+    <p class="form-eyebrow">GET STARTED</p>
+
+    <h2>MEMBERSHIP<br>REGISTRATION</h2>
+
+    <p class="form-description">
+        Enter your details below to register as a club member.
+    </p>
+
+    <form action="Registration.html" method="get" onsubmit="showPopup(event)">
+
+        <!-- FULL NAME -->
+        <label for="fullname">Full Name *</label>
+
+        <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="Enter your full name"
+            autocomplete="name"
+            required
+        >
+
+        <!-- TP NUMBER -->
+        <label for="tpnumber">TP Student ID *</label>
+
+        <input
+            type="text"
+            id="tpnumber"
+            name="tpnumber"
+            placeholder="Enter your 6-digit TP number"
+            pattern="[0-9]{6}"
+            maxlength="6"
+            inputmode="numeric"
+            title="Enter exactly 6 digits"
+            required
+        >
+
+        <!-- GENDER -->
+        <label for="gender">Gender *</label>
+
+        <select id="gender" name="gender" required>
+            <option value="" disabled selected>Select your gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+        </select>
+
+        <!-- BIRTHDAY -->
+        <label>Date of Birth *</label>
+
+        <div class="birthday-fields">
+
+            <select name="day" aria-label="Day" required>
+                <option value="" disabled selected>Day</option>
+                <option>1</option><option>2</option>
+                <option>3</option><option>4</option>
+                <option>5</option><option>6</option>
+                <option>7</option><option>8</option>
+                <option>9</option><option>10</option>
+                <option>11</option><option>12</option>
+                <option>13</option><option>14</option>
+                <option>15</option><option>16</option>
+                <option>17</option><option>18</option>
+                <option>19</option><option>20</option>
+                <option>21</option><option>22</option>
+                <option>23</option><option>24</option>
+                <option>25</option><option>26</option>
+                <option>27</option><option>28</option>
+                <option>29</option><option>30</option>
+                <option>31</option>
+            </select>
+
+            <select name="month" aria-label="Month" required>
+                <option value="" disabled selected>Month</option>
+                <option value="1">January</option>
+                <option value="2">February</option>
+                <option value="3">March</option>
+                <option value="4">April</option>
+                <option value="5">May</option>
+                <option value="6">June</option>
+                <option value="7">July</option>
+                <option value="8">August</option>
+                <option value="9">September</option>
+                <option value="10">October</option>
+                <option value="11">November</option>
+                <option value="12">December</option>
+            </select>
+
+            <select name="year" aria-label="Year" required>
+                <option value="" disabled selected>Year</option>
+                <option>2010</option><option>2009</option>
+                <option>2008</option><option>2007</option>
+                <option>2006</option><option>2005</option>
+                <option>2004</option><option>2003</option>
+                <option>2002</option><option>2001</option>
+                <option>2000</option><option>1999</option>
+                <option>1998</option><option>1997</option>
+                <option>1996</option><option>1995</option>
+            </select>
+
+        </div>
+
+        <!-- EMAIL -->
+        <label for="email">Email Address *</label>
+
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+            autocomplete="email"
+            required
+        >
+
+        <!-- PHONE -->
+        <label for="phone">Phone Number *</label>
+
+        <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="Enter your phone number"
+            autocomplete="tel"
+            required
+        >
+
+        <p class="form-note">
+            Your details will be used for membership registration
+            and club-related communications.
+        </p>
+
+        <button type="submit" class="register-button">
+            REGISTER AS MEMBER
+        </button>
+
+    </form>
+
+    <script>
+        function showPopup(event) {
+            event.preventDefault();
+            alert("Your registration has been submitted!");
+            event.target.reset();
+        }
+    </script>
+
+</div>
+
+
+        </section>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div id="footer" class="footer">
+
+        <div class="footer-column footer-brand">
+            <h2><span class="gold">●</span> APU SNOOKER CLUB</h2>
+            <p>Snooker | Community | Sports</p>
+            <p>
+                Bringing students together through passion,
+                friendship and the game of snooker.
+            </p>
+        </div>
+
+        <div class="footer-column">
+            <h3>QUICK LINKS</h3>
+            <a href="index.html">Home</a>
+            <a href="AboutUs.html">About Us</a>
+            <a href="Membership.html">Membership</a>
+            <a href="Events.html">Events</a>
+            <a href="Announcements.html">Announcements</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>CLUB</h3>
+            <a href="Membership.html">Join Us</a>
+            <a href="Registration.html">Register Now</a>
+            <a href="Classes.html">Classes</a>
+            <a href="Shop.html">Shop</a>
+            <a href="FAQ.html">FAQ</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>CONTACT</h3>
+            <p><span class="gold">✉</span>
+                <a href="ContactUs.html">Contact Us</a>
+            </p>
+            <p><span class="gold">◆</span> Asia Pacific University</p>
+            <p><span class="gold">●</span> Kuala Lumpur, Malaysia</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>Break Your Limits</p>
+        <p>© 2026 APU Snooker Club. All Rights Reserved.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
