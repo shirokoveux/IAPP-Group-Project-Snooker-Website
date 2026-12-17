@@ -1,70 +1,42 @@
-# USE CASE DIAGRAM
-## APU Snooker Club Website
+## System Modeling
 
-### Description
+### Activity Diagram – APU Snooker Club Website
 
-This Use Case Diagram illustrates the interactions
-between website visitors and the APU Snooker Club
-website. It identifies the main functions available
-to visitors, including browsing club information,
-viewing classes, making booking demonstrations,
-registering for membership and providing feedback.
+This Activity Diagram illustrates how visitors navigate
+the APU Snooker Club website and interact with its
+main features.
 
 ```mermaid
-usecase-beta
-direction LR
+flowchart TD
+    A([Start]) --> B[Open APU Snooker Club Website]
+    B --> C[Display Homepage]
+    C --> D{Choose an Action}
 
-actor Visitor("Website Visitor")
+    D --> E[Browse Club Information]
+    D --> F[View Classes and Timetable]
+    D --> G[Access Booking]
+    D --> H[View Membership]
+    D --> I[Contact or Give Feedback]
+    D --> J[Search Website]
 
-systemBoundary "APU Snooker Club Website"
+    E --> K([End])
+    F --> K
 
-    Home("View Homepage")
-    About("View About Us")
-    Rules("View Snooker Rules")
-    Equipment("View Equipment")
-    Gallery("View Gallery")
-    FAQ("View FAQs")
+    G --> L[Fill in Booking Form]
+    L --> M{Required Fields Completed?}
+    M -->|No| L
+    M -->|Yes| N[Display Demo Confirmation]
+    N --> K
 
-    Classes("View Classes")
-    Levels("View Learning Levels")
-    Timetable("View Timetable")
-    Booking("Submit Booking Form")
+    H --> O[Open Registration Form]
+    O --> P[Display Demo Confirmation]
+    P --> K
 
-    Events("View Events")
-    Announcements("View Announcements")
+    I --> Q[Complete Enquiry or Feedback Form]
+    Q --> R[Display Demo Message]
+    R --> K
 
-    Membership("View Membership")
-    Registration("Submit Registration Form")
-
-    Contact("View Contact Information")
-    Enquiry("Submit Enquiry")
-    Feedback("Submit Feedback")
-
-    Search("Search Website")
-
-end
-
-Visitor --> Home
-Visitor --> About
-Visitor --> Rules
-Visitor --> Equipment
-Visitor --> Gallery
-Visitor --> FAQ
-
-Visitor --> Classes
-Visitor --> Levels
-Visitor --> Timetable
-Visitor --> Booking
-
-Visitor --> Events
-Visitor --> Announcements
-
-Visitor --> Membership
-Visitor --> Registration
-
-Visitor --> Contact
-Visitor --> Enquiry
-Visitor --> Feedback
-
-Visitor --> Search
+    J --> S[Enter Search Keyword]
+    S --> T[Open Matching Webpage]
+    T --> K
 ```
