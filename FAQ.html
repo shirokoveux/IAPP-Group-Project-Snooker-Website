@@ -193,6 +193,20 @@
     <h3>APU SNOOKER CLUB</h3>
     <p>Break Your Limits | © 2026 APU Snooker Club</p>
 </div>
+        <script>
+      document.querySelectorAll(".faq-item").forEach((item) => {
+        item.addEventListener("mouseenter", function () {
+          document.querySelectorAll(".faq-item").forEach((faq) => {
+            faq.classList.remove("active");
+          });
 
+          this.classList.add("active");
+        });
+
+        item.addEventListener("mouseleave", function () {
+          this.classList.remove("active");
+        });
+      });
+    </script>
 </body>
 </html>
