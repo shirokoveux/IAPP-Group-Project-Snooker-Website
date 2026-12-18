@@ -117,10 +117,10 @@
         window.addEventListener("DOMContentLoaded", function () {
             const heroItems = document.querySelectorAll(".homepage .slide-up, .introduction .slide-up");
 
-            heroItems.forEach(function (el, Homepage) {
+            heroItems.forEach(function (el, index) {
                 setTimeout(function () {
                     el.classList.add("is-visible");
-                }, Homepage * 200);
+                }, index * 200);
             });
         });
     </script>
