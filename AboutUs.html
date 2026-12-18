@@ -3,28 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us</title>
-    <link href="Master.css" rel="stylesheet" type="text/css" />
+    <title>about</title>
+    <link href="Homepage.css" rel="stylesheet" type="text/css" />
+    <link href="Ben.css" rel="stylesheet" type="text/css" />
 </head>
-
 <body>
-    <div id="container">
-        <div id="header">
+<div id="header">
 
-            <a href="Homepage.html" class="logo">
-                <img src="ASC Logo.png" alt="Logo">
-            </a>
+    <a href="Homepage.html" class="logo">
+        <img src="ASC Logo.png">
+    </a>
 
-            <div id="nav">
-                <a href="Homepage.html">Home</a>
-                <a href="AboutUs.html">About Us</a>
-                <a href="ContactUs.html">Contact Us</a>
+    <div id="nav">
 
-                <input type="text" placeholder="Search...">
-                <button>Search</button>
-                
+        <a href="Homepage.html">Home</a>
+
+        <div class="dropdown">
+            <a href="AboutUs.html">About Us ▾</a>
+            <div class="dropdown-menu">
+                <a href="Rules.html">Rules</a>
+                <a href="Equipment.html">Equipments</a>
+                <a href="Gallery.html">Gallery</a>
             </div>
         </div>
+        <div class="dropdown">
+            <a href="Events.html">Events ▾</a>
+            <div class="dropdown-menu">
+                <a href="Timetable.html">Timetable</a>
+            </div>
+        </div>
+        <a href="Membership.html">Membership</a>
+        <div class="dropdown">
+            <a href="ContactUs.html">Contact Us ▾</a>
+            <div class="dropdown-menu">
+                <a href="Feedback.html">Feedback</a>
+            </div>
+        </div>
+    </div>
+
+    <a href="Registration.html" id="registerButton">Register</a>
+</div>
 
         <div id="content" class="aboutus-page">
             <div class="about-banner">
@@ -34,7 +52,7 @@
                     </p>
                     <h1>
                         Discover the Art of Snooker.<br>
-                        No Skills? Skill Issue.
+                        No Skills? No Problem!
                     </h1>   
                     <p>
                         APU Snooker Club brings together students
@@ -59,26 +77,7 @@
                     </div>
                 </div>
             </div>
-            
-            <div class="about-story" id="our-story">
-                <img src="snooker1.jpg" alt="Snooker Table">
-                <div class="about-story-text">                   
-                    <h2>OUR STORY</h2>
-                    <p>
-                        APU Snooker Club is a student community
-                        that brings together people who share
-                        an interest in snooker.
-                    </p>
-                    <p>
-                        We aim to create a welcoming environment
-                        where students can enjoy the game,
-                        develop their skills and connect with
-                        others who share the same passion.
-                    </p>
 
-                </div>
-            </div>
-            
             <div class="about-info">
                 <h2>OUR MISSION &amp; VISION</h2>
                 <div class="about-values">
@@ -107,52 +106,16 @@
                             to discover snooker and enjoy the
                             experience together.
                         </p>
-
                     </div>
                 </div>
             </div>
         </div>
-            <div class="about-join">
-                <h2>READY TO HIT SOME BALLS?</h2>
-                <p>
-                    Miss the shot? Blame the table :)
-                </p>
-                <a href="RegistrationForm.html" class="about-button">
-                    JOIN US!
-                </a>
-                
-            </div>
-        </div>
-
-        <div id="footer">
-            <table>
-                <tr>
-                    <td><a href="Homepage.html">Home</a></td>
-                    <td><a href="AboutUs.html">About Us</a></td>
-                    <td><a href="Login.html">Login / Sign up</a></td>
-                </tr>
-                <tr>
-                    <td><a href="ContactUs.html">Contact Us</a></td>
-                    <td><a href="Members.html">Members</a></td>
-                    <td><a href="FAQ.html">FAQ</a></td>
-                </tr>
-                <tr>
-                    <td><a href="Announcements.html">Announcements</a></td>
-                    <td><a href="Classes.html">Classes</a></td>
-                    <td><a href="Membership.html">Membership</a></td>
-                </tr>
-                <tr>
-                    <td><a href="Events.html">Events</a></td>
-                    <td><a href="Shop.html">Shop</a></td>
-                    <td><a href="History.html">History</a></td>
-                </tr>
-            </table>
-
-            <p>Break Your Limits</p>
-            <p>© 2026 APU Snooker Club, All Rights Reserved</p>
-
-        </div>
     </div>
+
+<div id="footer">
+    <h3>APU SNOOKER CLUB</h3>
+    <p>Break Your Limits | © 2026 APU Snooker Club</p>
+</div>
     
 </body>
 </html>
