@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+    <link href="Homepage.css" rel="stylesheet" type="text/css" />
+    <link href="Bryan.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="header">
+
+    <a href="Homepage.html" class="logo">
+        <img src="ASC Logo.png">
+    </a>
+
+    <div id="nav">
+
+        <a href="Homepage.html">Home</a>
+
+        <div class="dropdown">
+            <a href="AboutUs.html">About Us ▾</a>
+            <div class="dropdown-menu">
+                <a href="Rules.html">Rules</a>
+                <a href="Equipment.html">Equipments</a>
+                <a href="Gallery.html">Gallery</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <a href="Events.html">Events ▾</a>
+            <div class="dropdown-menu">
+                <a href="Timetable.html">Timetable</a>
+            </div>
+        </div>
+        <a href="Membership.html">Membership</a>
+        <div class="dropdown">
+            <a href="ContactUs.html">Contact Us ▾</a>
+            <div class="dropdown-menu">
+                <a href="Feedback.html">Feedback</a>
+            </div>
+        </div>
+    </div>
+
+    <a href="Registration.html" id="registerButton">Register</a>
+</div>
+
+<div class="bryan-main-wrap">
+            <section class="bryan-section">
+                <h2 class="bryan-heading">TIMETABLE</h2>
+
+                <div class="bryan-box">
+                    <table class="bryan-schedule-table">
+                        <thead>
+                            <tr>
+                                <th>DATE</th>
+                                <th>DAY</th>
+                                <th>TIME</th>
+                                <th>EVENT</th>
+                                <th>ACTION</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>19 Dec 2026</td>
+                                <td>Saturday</td>
+                                <td>10:30 AM – 12:30 PM</td>
+                                <td><span class="bryan-badge">Break &amp; Cue Clinic</span></td>
+                                <td><a href="registration.html" class="bryan-table-btn">Book</a></td>
+                            </tr>
+                            <tr>
+                                <td>21 Dec 2026</td>
+                                <td>Monday</td>
+                                <td>5:30 PM – 7:30 PM</td>
+                                <td><span class="bryan-badge">Friendly Match Night</span></td>
+                                <td><a href="registration.html" class="bryan-table-btn">Book</a></td>
+                            </tr>
+                            <tr>
+                                <td>23 Dec 2026</td>
+                                <td>Wednesday</td>
+                                <td>6:00 PM – 8:00 PM</td>
+                                <td><span class="bryan-badge">Tactical Frame Practice</span></td>
+                                <td><a href="registration.html" class="bryan-table-btn">Book</a></td>
+                            </tr>
+                            <tr>
+                                <td>26 Dec 2026</td>
+                                <td>Saturday</td>
+                                <td>2:00 PM – 5:00 PM</td>
+                                <td><span class="bryan-badge">Year-End Mini Cup</span></td>
+                                <td><a href="registration.html" class="bryan-table-btn">Book</a></td>
+                            </tr>
+                            <tr>
+                                <td>28 Dec 2026</td>
+                                <td>Monday</td>
+                                <td>5:30 PM – 7:30 PM</td>
+                                <td><span class="bryan-badge">Open Table &amp; Sparring</span></td>
+                                <td><a href="registration.html" class="bryan-table-btn">Book</a></td>
+                            </tr>
+                            <tr>
+                                <td>30 Dec 2026</td>
+                                <td>Wednesday</td>
+                                <td>6:00 PM – 8:30 PM</td>
+                                <td><span class="bryan-badge">New Year Challenge</span></td>
+                                <td><a href="registration.html" class="bryan-table-btn">Book</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="bryan-section">
+                <h2 class="bryan-heading">CALENDAR</h2>
+
+                <div class="bryan-cal-layout">
+                    <div class="bryan-box bryan-cal-left">
+                        <div class="bryan-cal-header">
+                            <button type="button" class="bryan-cal-nav-btn" onclick="changeBryanMonth(-1)">&laquo; Prev</button>
+                            <h3 id="bryan-cal-month-title" class="bryan-cal-title"></h3>
+                            <button type="button" class="bryan-cal-nav-btn" onclick="changeBryanMonth(1)">Next &raquo;</button>
+                        </div>
+
+                        <div class="bryan-cal-weekdays">
+                            <div>MON</div>
+                            <div>TUE</div>
+                            <div>WED</div>
+                            <div>THU</div>
+                            <div>FRI</div>
+                            <div>SAT</div>
+                            <div>SUN</div>
+                        </div>
+
+                        <div id="bryan-cal-days" class="bryan-cal-days"></div>
+                    </div>
+
+                    <div class="bryan-box bryan-cal-right">
+                        <h3 id="bryan-cal-selected-date" class="bryan-cal-detail-date"></h3>
+                        <div class="bryan-cal-divider"></div>
+                        <div id="bryan-cal-detail-body" class="bryan-cal-detail-body"></div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <div id="footer">
+            <h3>APU SNOOKER CLUB</h3>
+            <p>Break Your Limits | © 2026 APU Snooker Club</p>
+        </div>
+
+    <script>
+        const bryanDatedEvents = {
+            "2026-12-19": [
+                { title: "Break & Cue Clinic", time: "10:30 AM – 12:30 PM", note: "APU Snooker Lounge" }
+            ],
+            "2026-12-21": [
+                { title: "Friendly Match Night", time: "5:30 PM – 7:30 PM", note: "Singles & Doubles" }
+            ],
+            "2026-12-23": [
+                { title: "Tactical Frame Practice", time: "6:00 PM – 8:00 PM", note: "Safety & Frame Control" }
+            ],
+            "2026-12-26": [
+                { title: "Year-End Mini Cup", time: "2:00 PM – 5:00 PM", note: "Club Knockout Event" }
+            ],
+            "2026-12-28": [
+                { title: "Open Table & Sparring", time: "5:30 PM – 7:30 PM", note: "Member Practice Session" }
+            ],
+            "2026-12-30": [
+                { title: "New Year Challenge", time: "6:00 PM – 8:30 PM", note: "Exhibition & Mini Frames" }
+            ]
+        };
+
+        let bryanCurrentDate = new Date(2026, 11, 1);
+        let bryanSelectedDate = new Date(2026, 11, 19); 
+
+        const bryanMonthNames = [
+            "January", "February", "March", "April", "May", "June",
+            "July", "August", "September", "October", "November", "December"
+        ];
+
+        const bryanWeekdayNames = [
+            "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"
+        ];
+
+        function formatBryanDateKey(dateObj) {
+            return dateObj.getFullYear() + "-" +
+                String(dateObj.getMonth() + 1).padStart(2, "0") + "-" +
+                String(dateObj.getDate()).padStart(2, "0");
+        }
+
+        function changeBryanMonth(step) {
+            bryanCurrentDate.setMonth(bryanCurrentDate.getMonth() + step);
+            renderBryanCalendar();
+        }
+
+        function formatBryanFullDate(dateObj) {
+            return bryanWeekdayNames[dateObj.getDay()] + ", " +
+                dateObj.getDate() + " " +
+                bryanMonthNames[dateObj.getMonth()] + " " +
+                dateObj.getFullYear();
+        }
+
+        function isSameBryanDay(d1, d2) {
+            return d1.getFullYear() === d2.getFullYear() &&
+                d1.getMonth() === d2.getMonth() &&
+                d1.getDate() === d2.getDate();
+        }
+
+        function renderBryanCalendar() {
+            const year = bryanCurrentDate.getFullYear();
+            const month = bryanCurrentDate.getMonth();
+
+            document.getElementById("bryan-cal-month-title").textContent =
+                bryanMonthNames[month] + " " + year;
+
+            const daysContainer = document.getElementById("bryan-cal-days");
+            daysContainer.innerHTML = "";
+
+            const firstDayOfMonth = new Date(year, month, 1).getDay();
+            const startOffset = firstDayOfMonth === 0 ? 6 : firstDayOfMonth - 1;
+            const daysInMonth = new Date(year, month + 1, 0).getDate();
+
+            for (let i = 0; i < startOffset; i++) {
+                const emptyCell = document.createElement("div");
+                emptyCell.className = "bryan-cal-day empty";
+                daysContainer.appendChild(emptyCell);
+            }
+
+            for (let day = 1; day <= daysInMonth; day++) {
+                const dateObj = new Date(year, month, day);
+                const key = formatBryanDateKey(dateObj);
+                const events = bryanDatedEvents[key] || [];
+
+                const cell = document.createElement("button");
+                cell.type = "button";
+                cell.className = "bryan-cal-day";
+
+                if (isSameBryanDay(dateObj, bryanSelectedDate)) {
+                    cell.classList.add("selected");
+                }
+
+                cell.innerHTML = "<span>" + day + "</span>" +
+                    (events.length > 0 ? '<span class="bryan-cal-dot"></span>' : "");
+
+                cell.onclick = function () {
+                    bryanSelectedDate = new Date(year, month, day);
+                    renderBryanCalendar();
+                    renderBryanSelectedDetail();
+                };
+
+                daysContainer.appendChild(cell);
+            }
+
+            renderBryanSelectedDetail();
+        }
+
+        function renderBryanSelectedDetail() {
+            const dateTitleEl = document.getElementById("bryan-cal-selected-date");
+            const bodyEl = document.getElementById("bryan-cal-detail-body");
+
+            dateTitleEl.textContent = formatBryanFullDate(bryanSelectedDate);
+
+            const key = formatBryanDateKey(bryanSelectedDate);
+            const events = bryanDatedEvents[key] || [];
+
+            if (events.length === 0) {
+                bodyEl.innerHTML = '<p class="bryan-cal-empty-msg">No events scheduled for this day.</p>';
+                return;
+            }
+
+            let html = '<div class="bryan-cal-session-list">';
+            events.forEach(function (ev) {
+                html +=
+                    '<div class="bryan-cal-session-card">' +
+                        '<div class="bryan-cal-session-top">' +
+                            '<span class="bryan-badge">' + ev.title + '</span>' +
+                            '<span class="bryan-cal-session-time">' + ev.time + '</span>' +
+                        '</div>' +
+                        '<div class="bryan-cal-session-meta">' + ev.note + '</div>' +
+                        '<a href="registration.html" class="bryan-table-btn bryan-cal-book-btn">Book</a>' +
+                    '</div>';
+            });
+            html += '</div>';
+            bodyEl.innerHTML = html;
+        }
+
+        window.addEventListener("DOMContentLoaded", function () {
+            renderBryanCalendar();
+        });
+    </script>
+</body>
+</html>
