@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+    <link href="Homepage.css" rel="stylesheet" type="text/css" />
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -23,13 +24,236 @@
     <link href="Shehab-Events.css" rel="stylesheet" type="text/css" />
     <link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&display=swap" rel="stylesheet">
     <title>Events</title>
-    <a class="join-button" href="registration.html">Join</a>
 </head>
+
 <body>
-    <div id="TitleText" style="text-align: center; margin-top: 50px; font-size: 70px;">
+    <div id="header">
+        <a href="index.html" class="logo">
+            <img src="ASC Logo.png">
+        </a>
+
+        <div id="nav">
+            <a href="index.html">Home</a>
+            <div class="dropdown">
+                <a href="AboutUs.html">About Us</a>
+                <div class="dropdown-menu">
+                    <a href="Rules.html">Rules</a>
+                    <a href="Equipment.html">Equipments</a>
+                    <a href="Gallery.html">Gallery</a>
+                    <a href="FAQ.html">FAQ</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <a href="Classes.html">Classes</a>
+                <div class="dropdown-menu">
+                    <a href="Levels.html">Levels</a>
+                    <a href="Timetable.html">Timetable</a>
+                    <a href="Booking.html">Booking</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <a href="Events.html">Events</a>
+                <div class="dropdown-menu">
+                    <a href="Announcements.html">Announcements</a>
+                    <a href="SubEvent1.html">Sub-event 1</a>
+                    <a href="SubEvent2.html">Sub-event 2</a>
+                    <a href="SubEvent3.html">Sub-event 3</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <a href="Membership.html">Membership</a>
+                <div class="dropdown-menu">
+                    <a href="Registration.html">Registration Form</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <a href="ContactUs.html">Contact Us</a>
+                <div class="dropdown-menu">
+                    <a href="Enquiry.html">Enquiry</a>
+                    <a href="Feedback.html">Feedback</a>
+                </div>
+            </div>
+        </div>
+        <form id="searchForm" onsubmit="searchPage(event)">
+            <input type="text" id="searchInput" placeholder="Search pages...">
+            <button type="submit">Search</button>
+        </form>
+    </div>
+    <section class="hero hero-blend">
+    <div id="TitleText" style="text-align: center; margin-top: 60px; font-size: 80px; color: white;">
         EVENTS
     </div>
-    
+    <div class="google-sans-regular" style="text-align: center; margin-top: 20px; font-size: 20px; color: white;">
+        Join us for our exciting events and activities! <br>
+        From weekly casual sessions to month-long tournaments, there's something for everyone. <br>
+        Don't miss out on the fun - register now and be a part of our vibrant community!
+    </div>
+    <br>
+    <a class="join-button" class="google-sans-regular" href="registration.html">Join</a>
+    <a class="join-button learn-button" class="google-sans-regular" href="#events">Learn More</a>
+</section>
+<section class="next-section" id="events">
+    <div class="about">
+
+        <div class="about-text">
+            <div id="TitleText" style="color: white; font-size: 40px;">
+                OUR WEEKLY <br>
+                CASUAL SESSIONS
+            </div>
+            <div class="google-sans-regular" style="color: rgb(148, 147, 147);">
+                Weekly casual sessions to ease the mind from the stress of the week.
+                These sessions are designed to help you relax and unwind, providing
+                a perfect opportunity to connect with others and enjoy a fun and engaging experience.
+            </div>
+        </div>
+
+        <div class="about-image" data-photos="EventsImage1.jpeg, EventImage12.jpg, EventImage13.jpg">
+            <img src="EventsImage1.jpeg" alt="Events Image">
+            <div class="caption">
+            <div id="TitleText" style="color: white; font-size: 20px; text-align: left; margin-top: 10px;">
+                RELAX AND UNWIND
+            </div>
+            <br>
+            <div class="google-sans-regular" style="color: rgb(148, 147, 147); text-align: left; font-size: 15px;">
+                Join us for our weekly casual sessions and take a break from the stress of the week. <br>
+                Relax, unwind, and enjoy a fun and engaging experience with fellow players!
+            </div>
+            </div>
+        </div>
+    </div>
+    <br>
+    <Br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <div class="about">
+        <div class="about-text">
+            <div id="TitleText" style="color: white; font-size: 40px;">
+                MONTH-LONG <br>
+                TOURNAMENTS
+                
+            </div>
+            <div class="google-sans-regular" style="color: rgb(148, 147, 147);">
+                Our month-long tournaments are designed to provide a competitive and exciting experience for players of all skill levels. 
+                These tournaments offer a chance to showcase your skills, compete against other players, and win prizes!
+            </div>
+        </div>
+
+        
+        <div class="about-image" data-photos="EventImage2.jpg, EventImage21.jpg, EventImage22.jpeg">
+            <img src="EventImage2.jpg" alt="Events Image">
+            <div class="caption">
+            <div id="TitleText" style="color: white; font-size: 20px; text-align: left; margin-top: 10px;">
+                STAR PLAYER
+            </div>
+            <br>
+            <div class="google-sans-regular" style="color: rgb(148, 147, 147); text-align: left; font-size: 15px;">
+                Compete against previous champions or new players and prove your skills in our tournaments. <br>
+                A chance to become a star player and showcase your talent to the snooker community!    
+            </div>
+            </div>
+
+    </div>
+</section>
+<div id="footer" class="footer">
+    <div class="footer-column footer-brand">
+        <h2><span class="gold">●</span> APU SNOOKER CLUB</h2>
+        <p>
+            Snooker | Community | Sports
+        </p>
+        <p>
+            Bringing students together through
+            passion, friendship and the game
+            of snooker.
+        </p>
+    </div>
+
+    <div class="footer-column">
+        <h3>QUICK LINKS</h3>
+        <a href="index.html">Home</a>
+        <a href="AboutUs.html">About Us</a>
+        <a href="Membership.html">Membership</a>
+        <a href="Events.html">Events</a>
+        <a href="Announcements.html">Announcements</a>
+    </div>
+
+    <div class="footer-column">
+        <h3>CLUB</h3>
+        <a href="Membership.html">Join Us</a>
+        <a href="Members.html">Members</a>
+        <a href="Classes.html">Classes</a>
+        <a href="Shop.html">Shop</a>
+        <a href="FAQ.html">FAQ</a>
+    </div>
+
+    <div class="footer-column">
+        <h3>CONTACT</h3>
+        <p>
+            <span class="gold">✉</span>
+            <a href="ContactUs.html">Contact Us</a>
+        </p>
+        <p>
+            <span class="gold">◆</span>
+            Asia Pacific University
+        </p>
+        <p>
+            <span class="gold">●</span>
+            Kuala Lumpur, Malaysia
+        </p>
+    </div>
+</div>
+<div class="footer-bottom">
+    <p>Break Your Limits</p>
+    <p>© 2026 APU Snooker Club. All Rights Reserved.</p>
+    <br>
+</div>
+<script>
+document.querySelectorAll('.about-image[data-photos]').forEach(box => {
+    const photos = box.dataset.photos.split(',').map(name => name.trim());
+    let index = 0;
+
+    async function nextPhoto() {
+        if (box.matches(':hover')) return;     
+
+        const oldImg = box.querySelector('img');
+        const newImg = oldImg.cloneNode();
+        index = (index + 1) % photos.length;
+        newImg.src = photos[index];
+
+        try {
+            await newImg.decode();              
+        } catch {
+            return;                             
+        }
+
+        // lay the new photo over the old one
+        newImg.style.position = 'absolute';
+        newImg.style.top = 0;
+        newImg.style.left = 0;
+        oldImg.after(newImg);
+
+        const timing = { duration: 600, easing: 'ease-in-out' };
+
+        oldImg.animate([{ translate: '0' }, { translate: '-100%' }],
+                       { ...timing, fill: 'forwards' });
+
+        newImg.animate([{ translate: '100%' }, { translate: '0' }], timing)
+              .onfinish = () => {
+                  oldImg.remove();
+                  newImg.style.position = '';   
+              };
+    }
+
+    setInterval(nextPhoto, 3000);
+});
+</script>
 </body>
 </html>
-<!--Code was made with love by Shehab Ahmed--!>
