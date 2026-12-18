@@ -1,0 +1,816 @@
+/*ABOUT US PAGE*/
+/*BANNER*/
+.about-banner{
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    padding: 40px 10.5%;
+    box-sizing: border-box;
+    background-image:
+        linear-gradient(rgba(0,30,25,0.7), rgba(0,20,15,0.7)),
+        url("aboutusBg.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.about-banner-text{
+    max-width: 1050px;
+}
+
+.about-banner .about-label{
+    color: #D4AF37;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.about-banner h1{
+    font-family: Georgia, serif;
+    font-size: 60px;
+    font-weight: normal;
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.about-banner p{
+    font-family: Georgia, serif;
+    font-size: 20px;
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+
+/*BANNER BUTTONS*/
+.about-buttons{
+    margin-top: 30px;
+}
+
+.about-button{
+    display: inline-block;
+    background-color: #D4AF37;
+    color: black;
+    padding: 15px 30px;
+    margin-right: 10px;
+    margin-top: 10px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.second-button{
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+}
+
+.about-button:hover{
+    background-color: white;
+    color: black;
+}
+
+/*MISSION AND VISION*/
+.about-info{
+    background-color: #222222;
+    color: white;
+    padding: 45px 8%;
+}
+
+.about-info h2{
+    color: #D4AF37;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.about-values{
+    display: flex;
+    gap: 25px;
+}
+
+.about-value{
+    background-color: #111111;
+    border: 1px solid #D4AF37;
+    border-radius: 8px;
+    padding: 25px;
+    flex: 1;
+}
+
+.about-value h3{
+    color: #D4AF37;
+    font-size: 16px;
+}
+
+.about-value h4{
+    font-family: Georgia, serif;
+    font-size: 23px;
+    line-height: 1.4;
+}
+
+.about-value p{
+    line-height: 1.7;
+}
+
+/*EQUIPMENT PAGE*/
+#content.Equipment-page{
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("EquipmentBg.png");
+    color: white;
+    text-align: center;
+    padding: 40px 30px;
+}
+
+#content.Equipment-page h1{
+    font-size: 36px;
+}
+
+#content.Equipment-page h2{
+    font-size: 28px;
+    margin-top: 35px;
+    margin-bottom: 20px;
+}
+
+/*CORE EQUIPMENT*/
+.equipment-container{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 30px auto 50px;
+}
+
+.Core-Equipment{
+    background-color: rgba(0,0,0,0.7);
+    padding: 20px;
+    width: 320px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.Core-Equipment img{
+    width: 250px;
+    height: 180px;
+    object-fit: contain;
+}
+
+.Core-Equipment h3{
+    font-size: 23px;
+}
+
+.Core-Equipment p{
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+/*ACCESSORIES*/
+.accessories-container{
+    width: 850px;
+    margin: 0 auto;
+}
+
+.Accessories{
+    background-color: rgba(0,0,0,0.7);
+    padding: 25px;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 20px 0;
+    text-align: left;
+}
+
+.Accessories img{
+    width: 180px;
+    height: 150px;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+.Accessory-text{
+    flex: 1;
+}
+
+.Accessory-text h3{
+    font-size: 22px;
+}
+
+.Accessory-text p{
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+/*GALLERY PAGE*/
+#content.gallery-page{
+    padding: 0;
+    background-color: #111d16;
+    color: white;
+}
+
+/*HEADINGS*/
+.members-heading,
+.memories-heading{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.members-heading p:first-child,
+.memories-heading p:first-child{
+    color: #d6b65f;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.members-heading h1,
+.memories-heading h1{
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.members-heading p:last-child,
+.memories-heading p:last-child{
+    color: #b9c4bb;
+    font-size: 14px;
+}
+
+/*MEET THE CREW*/
+.members-section{
+    background-color: #111d16;
+    padding: 45px 35px;
+}
+
+.member-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.member-card{
+    background-color: #20392b;
+    border: 1px solid #3c5946;
+    text-align: center;
+}
+
+.member-card img{
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.member-info{
+    padding: 18px 10px;
+}
+
+.member-info h2{
+    font-size: 19px;
+    margin: 0 0 8px;
+}
+
+.member-info span{
+    color: #d6b65f;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.member-info p{
+    color: #c0c9c1;
+    font-size: 12px;
+}
+
+/*OUR MEMORIES*/
+.memories-section{
+    background-color: #1c3828;
+    padding: 45px 35px;
+}
+
+.memories-heading{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/*PHOTO GRID*/
+.memory-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 180px;
+    gap: 15px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.memory-card{
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #101d15;
+}
+
+.memory-card img,
+.memory-card video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/*PHOTO POSITIONS*/
+.memory-featured{
+    grid-column: 1 / span 2;
+    grid-row: 1 / span 2;
+}
+
+/*TOP RIGHT*/
+.memory-grid .memory-card:nth-child(2){
+    grid-column: 3;
+    grid-row: 1;
+}
+
+.memory-grid .memory-card:nth-child(3){
+    grid-column: 3;
+    grid-row: 2;
+}
+
+/*BOTTOM LEFT*/
+.memory-tall{
+    grid-column: 1;
+    grid-row: 3 / span 2;
+}
+
+/*SQUARE PHOTOS*/
+.memory-grid .memory-card:nth-child(5),
+.memory-grid .memory-card:nth-child(7){
+    width: 180px;
+    height: 180px;
+    justify-self: center;
+}
+
+.memory-grid .memory-card:nth-child(5){
+    grid-column: 2;
+    grid-row: 3;
+}
+
+.memory-grid .memory-card:nth-child(7){
+    grid-column: 2;
+    grid-row: 4;
+}
+
+/*VERTICAL PHOTO ON RIGHT*/
+.memory-grid .memory-card:nth-child(6){
+    grid-column: 3;
+    grid-row: 3 / span 2;
+    width: 75%;
+    justify-self: center;
+}
+
+/*PHOTO CAPTION*/
+.memory-caption{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+    background: linear-gradient(transparent, rgba(0,0,0,0.85));
+    color: white;
+}
+
+.memory-caption h3{
+    margin: 0;
+}
+
+.memory-caption p{
+    font-size: 12px;
+}
+
+/*RESPONSIVE DESIGN*/
+@media screen and (max-width: 850px){
+    .memory-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .memory-grid .memory-card{
+        grid-column: auto;
+        grid-row: auto;
+        width: 100%;
+        height: 180px;
+    }
+}
+
+@media screen and (max-width: 550px){
+    .memory-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .memory-grid .memory-card{
+        height: 230px;
+    }
+}
+
+/*FAQ BACKGROUND*/
+.faq-body{
+    background-image:
+    linear-gradient(
+        rgba(21, 43, 30, 0.82),
+        rgba(16, 29, 21, 0.90)
+        ),
+        url("faqbgjpeg.jpeg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+}
+
+/*FAQ PAGE*/
+#faq-page{
+    max-width: 850px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+/*FAQ HEADING*/
+.faq-heading{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.faq-heading h1{
+    color: #D4AF37;
+    font-size: 32px;
+}
+
+.faq-heading p{
+    color: white;
+    font-size: 15px;
+}
+
+/*FAQ QUESTIONS*/
+.faq-item{
+    background-color: #C9D8C8;
+    border-left: 4px solid #D4AF37;
+    border-radius: 5px;
+    margin-bottom: 12px;
+}
+
+.faq-question{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 20px;
+    cursor: pointer;
+}
+
+.faq-question p{
+    color: #152B1E;
+    font-weight: bold;
+}
+
+.faq-question span{
+    color: #8A6A13;
+    font-size: 24px;
+    font-weight: bold;
+    transition: transform 0.3s;
+}
+
+.faq-item:hover .faq-question span{
+    transform: rotate(180deg);
+}
+
+/*FAQ ANSWERS*/
+.faq-answer{
+    display: none;
+    background-color: #E5EBE2;
+    padding: 0 20px 15px;
+}
+
+.faq-answer p{
+    color: #344638;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/*SHOW ANSWER WHEN HOVER*/
+.faq-item:hover .faq-answer{
+    display: block;
+}
+
+/*CONTACT US*/
+.faq-contact{
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 35px;
+    border-radius: 5px;
+}
+
+.faq-contact h2{
+    font-size: 24px;
+}
+
+.faq-contact p{
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.faq-contact a{
+    display: inline-block;
+    background-color: #D4AF37;
+    color: #152B1E;
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.faq-contact a:hover{
+    background-color: white;
+}
+
+/*RULES PAGE*/
+#content.rules-page{
+    padding: 0;
+    background-color: #111d16;
+    color: white;
+}
+
+/*RULES BANNER*/
+.rules-banner{
+    background: linear-gradient(
+        rgba(0,0,0,0.65),
+        rgba(0,0,0,0.75)
+    );
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.rules-banner-content{
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.rules-banner h1{
+    font-family: Georgia, serif;
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.rules-banner p{
+    color: #d0d8d0;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.rules-label{
+    color: #D4AF37;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+/*CLUB RULES*/
+.club-rules{
+    background-color: #17291e;
+    padding: 55px 8%;
+}
+
+/*SNOOKER RULES*/
+.snooker-rules{
+    background-color: #111d16;
+    padding: 55px 8%;
+}
+
+/*RULES HEADINGS*/
+.rules-heading{
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 35px;
+}
+
+.rules-heading h2{
+    font-family: Georgia, serif;
+    font-size: 34px;
+    color: #D4AF37;
+    margin: 12px 0;
+}
+
+.rules-heading > p:last-child{
+    color: #c0c9c1;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/*CLUB RULES CARDS*/
+.rules-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.rules-card{
+    background-color: #20392b;
+    border: 1px solid #3c5946;
+    border-radius: 8px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.rules-card:hover{
+    border-color: #D4AF37;
+    transform: translateY(-5px);
+}
+
+.rules-number{
+    display: inline-block;
+    color: #D4AF37;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.rules-card h3,
+.snooker-card h3{
+    color: #D4AF37;
+    font-size: 19px;
+    margin: 5px 0 12px;
+}
+
+.rules-card p,
+.snooker-card p{
+    color: #d0d8d0;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/*SNOOKER RULES CARDS*/
+.snooker-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.snooker-card{
+    background-color: #20392b;
+    border-left: 4px solid #D4AF37;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+/*SNOOKER SCORING*/
+.rules-scoring{
+    max-width: 1000px;
+    margin: 55px auto 0;
+    text-align: center;
+}
+
+.rules-scoring h3,
+.snooker-foul h3{
+    color: #D4AF37;
+    font-family: Georgia, serif;
+    font-size: 25px;
+}
+
+.rules-scoring > p{
+    color: #c0c9c1;
+    font-size: 14px;
+}
+
+.rules-score-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.rules-score-card{
+    background-color: #20392b;
+    border: 1px solid #3c5946;
+    border-radius: 8px;
+    padding: 20px 10px;
+}
+
+.rules-score-card h4{
+    color: white;
+    margin: 12px 0 5px;
+}
+
+.rules-score-card p{
+    color: #D4AF37;
+    font-size: 14px;
+    margin: 0;
+}
+
+/*COLOURED BALL*/
+.score-dot{
+    display: inline-block;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+.score-red{
+    background-color: #d92727;
+}
+
+.score-yellow{
+    background-color: #f5dc24;
+}
+
+.score-green{
+    background-color: #188c3b;
+}
+
+.score-brown{
+    background-color: #79452a;
+}
+
+.score-blue{
+    background-color: #2677d8;
+}
+
+.score-pink{
+    background-color: #ed91b5;
+}
+
+.score-black{
+    background-color: #080808;
+}
+
+/*COMMON FOULS*/
+.snooker-foul{
+    max-width: 1000px;
+    margin: 40px auto 0;
+    background-color: #20392b;
+    border: 1px solid #3c5946;
+    border-radius: 8px;
+    padding: 25px 30px;
+}
+
+.snooker-foul h3{
+    margin-top: 0;
+}
+
+.snooker-foul ul{
+    padding-left: 22px;
+    color: #d0d8d0;
+    line-height: 2;
+}
+
+.snooker-foul p{
+    color: #D4AF37;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/*BOTTOM REMINDER*/
+.rules-reminder{
+    background-color: #20392b;
+    text-align: center;
+    padding: 45px 20px;
+    border-top: 1px solid #3c5946;
+}
+
+.rules-reminder h2{
+    color: #D4AF37;
+    font-family: Georgia, serif;
+    font-size: 26px;
+}
+
+.rules-reminder p{
+    max-width: 650px;
+    margin: 15px auto 0;
+    color: #d0d8d0;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 850px){
+    .rules-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 550px){
+    .rules-banner h1{
+        font-size: 35px;
+    }
+    .club-rules,
+    .snooker-rules{
+        padding: 40px 20px;
+    }
+    .rules-grid,
+    .snooker-grid{
+        grid-template-columns: 1fr;
+    }
+    .rules-heading h2{
+        font-size: 28px;
+    }
+}

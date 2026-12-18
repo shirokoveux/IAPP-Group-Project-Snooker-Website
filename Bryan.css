@@ -1,331 +1,249 @@
-
-/* class.html */
-.class-homepage {
-    min-height: 550px;
-    background-image:
-    linear-gradient(rgba(9, 20, 14, 0.55), rgba(9, 20, 14, 0.55)),
-    url("prabal-kumar-_w189E1ebDc-unsplash.jpg");
-    background-size: cover;
-    background-position: center;
-    border-radius: 10px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 40px 25px;
-    color: white;
-}
-
-.class-hero-text {
-    max-width: 720px;
-}
-
-.class-button:hover {
-     color: #152B1E;
-    background-color: #D4AF37;  
-}
-
-
-.classes-button{
+.bryan-main-wrap{
     background-color: #152B1E;
+    padding: 45px 30px 60px 30px;
+}
+
+.bryan-section{
+    max-width: 1040px;
+    margin: 0 auto 50px auto;
+}
+
+.bryan-section:last-child{
+    margin-bottom: 0;
+}
+
+.bryan-heading{
     color: #D4AF37;
-    display: inline-block;
-    font-weight: bold;
-    padding: 12px 28px;
-    border-radius: 25px; 
-    border: none;
-    border: 1.5px solid #D4AF37;
-}
-
-
-
-.page-badge {
-    display: inline-block;
-    color: #D4AF37;
-    background-color: #152B1E;
-    border: 1px solid #D4AF37;
-    border-radius: 20px;
-    padding: 4px 14px;
-    font-size: 11px;
-    font-weight: bold;
-    letter-spacing: 1.5px;
-    margin-bottom: 12px;
-}
-
-/* sub-level file*/
-.sublevel-homepage {
-    min-height: 550px;
-    background-image:
-    linear-gradient(rgba(9, 20, 14, 0.55), rgba(9, 20, 14, 0.55)),
-    url("photo-1643300238111-3a74b5958bd5.avif");
-    background-size: cover;
-    background-position: center;
-    border-radius: 10px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    font-size: 26px;
+    letter-spacing: 2px;
     text-align: center;
-    padding: 40px 25px;
-    color: white;
+    margin: 0 0 22px 0;
 }
 
-.class-hero-text {
-    max-width: 720px;
-}
-
-.level-bryan {
-    align-items: flex-start;
-    text-align: left;
-    width: 280px;
-}
-
-.level-bryan ul {
-    color: #cccccc;
-    padding-left: 20px;
-    line-height: 1.6;
-    margin-bottom: 25px;
-}
-
-.level-bryan a.aboutus-button {
-    width: 100%;
-    box-sizing: border-box;
-    text-align: center;
-}
-/*timetable*/
-
-
-.bryan-subnav {
+.bryan-box{
     background-color: #09140e;
-    padding: 15px 30px;
-    text-align: center;
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    border-radius: 12px;
+    padding: 24px;
 }
 
-.bryan-nav-btn {
-    background-color: #152B1E;
-    color: #D4AF37;
-    display: inline-block;
-    font-weight: bold;
-    padding: 12px 28px;
-    border-radius: 25px;
-    border: 1.5px solid #D4AF37;
-    text-decoration: none;
-    transition: background-color 0.25s ease, color 0.25s ease;
-}
-
-.bryan-nav-btn:hover {
-    background-color: #D4AF37;
-    color: #09140e;
-}
-
-.bryan-content {
-    background-color: #152B1E;
-    padding: 50px 30px;
-    text-align: center;
-}
-
-.bryan-hero-text {
-    max-width: 720px;
-}
-
-.bryan-badge {
-    display: inline-block;
-    color: #D4AF37;
-    background-color: #152B1E;
-    border: 1px solid #D4AF37;
-    border-radius: 20px;
-    padding: 4px 14px;
-    font-size: 11px;
-    font-weight: bold;
-    letter-spacing: 1.5px;
-}
-
-.bryan-timetable-hero {
-    min-height: 450px;
-    background-image:
-    linear-gradient(rgba(9, 20, 14, 0.6), rgba(9, 20, 14, 0.6)),
-    url("photo-1711037695083-e5997939dff5.avif");
-    background-size: cover;
-    background-position: center;
-    border-radius: 10px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 40px 25px;
-    color: white;
-}
-
-.bryan-timetable-box {
-    max-width: 1000px;
-    margin: 35px auto 0 auto;
-    background-color: #09140e;
-    border: 1px solid rgba(212, 175, 55, 0.5);
-    border-radius: 10px;
-    padding: 25px;
-}
-
-.bryan-schedule-table {
+.bryan-schedule-table{
     width: 100%;
     border-collapse: collapse;
     text-align: left;
-    color: #cccccc;
+    color: #ffffff;
 }
 
-.bryan-schedule-table th {
+.bryan-schedule-table th{
     color: #D4AF37;
     font-size: 13px;
-    letter-spacing: 1.5px;
+    letter-spacing: 1px;
     padding: 14px 12px;
-    border-bottom: 1px solid #D4AF37;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.5);
 }
 
-.bryan-schedule-table td {
-    padding: 16px 12px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+.bryan-schedule-table td{
+    padding: 14px 12px;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.18);
     font-size: 14px;
 }
 
-.bryan-schedule-table tr:hover {
-    background-color: #152B1E;
+.bryan-schedule-table tr:last-child td{
+    border-bottom: none;
 }
 
-.bryan-table-btn {
+.bryan-badge{
     display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    background-color: #152B1E;
+    border: 1px solid rgba(212, 175, 55, 0.6);
+    color: #D4AF37;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.bryan-table-btn{
+    display: inline-block;
+    padding: 7px 20px;
+    border-radius: 20px;
     background-color: #D4AF37;
     color: #09140e;
-    font-weight: bold;
-    padding: 8px 18px;
-    border-radius: 25px;
-    border: 1.5px solid #D4AF37;
     font-size: 13px;
+    font-weight: bold;
     text-decoration: none;
-    transition: background-color 0.25s ease, color 0.25s ease;
+    transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.bryan-table-btn:hover {
-    background-color: #09140e;
-    color: #D4AF37;
+.bryan-table-btn:hover{
+    background-color: #f4d9b6;
 }
 
-.bryan-filter-bar {
+.bryan-cal-layout{
     display: flex;
-    justify-content: center;
-    gap: 14px;
-    margin: 30px auto 10px auto;
+    align-items: flex-start;
+    gap: 24px;
     flex-wrap: wrap;
 }
 
-.bryan-filter-btn {
-    background-color: #152B1E;
-    color: #D4AF37;
-    border: 1.5px solid #D4AF37;
-    border-radius: 25px;
-    padding: 10px 24px;
-    font-family: Verdana, sans-serif;
-    font-size: 14px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background-color 0.25s ease, color 0.25s ease;
+.bryan-cal-left{
+    flex: 1.45;
+    min-width: 320px;
 }
 
-.bryan-filter-btn:hover,
-.bryan-filter-btn.active {
-    background-color: #D4AF37;
-    color: #09140e;
+.bryan-cal-right{
+    flex: 1;
+    min-width: 280px;
 }
-/*Booking */
-.bryan-booking-hero {
-    min-height: 450px;
-    background-image:
-    linear-gradient(rgba(9, 20, 14, 0.6), rgba(9, 20, 14, 0.6)),
-    url("photo-1656381836187-79f6d0ae2e57.avif");
-    background-size: cover;
-    background-position: center;
-    border-radius: 10px;
+
+.bryan-cal-header{
     display: flex;
     align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 40px 25px;
-    color: white;
-}
-
-.bryan-booking-box {
-    max-width: 820px;
-    margin: 35px auto 0 auto;
-    background-color: #09140e;
-    border: 1px solid rgba(212, 175, 55, 0.5);
-    border-radius: 10px;
-    padding: 35px;
-    text-align: left;
-}
-
-.bryan-form-row {
-    display: flex;
-    gap: 20px;
-}
-
-.bryan-form-group {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
+    justify-content: space-between;
     margin-bottom: 20px;
 }
 
-.bryan-form-group textarea {
-    resize: none;
-}
-
-.bryan-form-group label {
+.bryan-cal-title{
     color: #D4AF37;
-    font-size: 13px;
-    font-weight: bold;
-    letter-spacing: 1px;
-    margin-bottom: 8px;
+    font-size: 22px;
+    margin: 0;
 }
 
-.bryan-form-group input,
-.bryan-form-group select,
-.bryan-form-group textarea {
-    padding: 11px 14px;
-    border-radius: 8px;
-    border: 1px solid rgba(212, 175, 55, 0.45);
+.bryan-cal-nav-btn{
     background-color: #152B1E;
+    color: #D4AF37;
+    border: 1.5px solid #D4AF37;
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-family: Verdana, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.bryan-cal-nav-btn:hover{
+    background-color: #D4AF37;
+    color: #09140e;
+}
+
+.bryan-cal-weekdays{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+    text-align: center;
+    color: #D4AF37;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+.bryan-cal-days{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+}
+
+.bryan-cal-day{
+    height: 58px;
+    background-color: #152B1E;
+    border: 1px solid rgba(212, 175, 55, 0.22);
+    border-radius: 8px;
     color: #ffffff;
     font-family: Verdana, sans-serif;
     font-size: 14px;
-    outline: none;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
-.bryan-form-group input:focus,
-.bryan-form-group select:focus,
-.bryan-form-group textarea:focus {
+.bryan-cal-day.empty{
+    background-color: transparent;
+    border-color: transparent;
+    cursor: default;
+}
+
+.bryan-cal-day:not(.empty):hover{
     border-color: #D4AF37;
 }
 
-.bryan-submit-btn {
-    width: 100%;
-    padding: 14px 28px;
-    border-radius: 25px;
-    border: 1.5px solid #D4AF37;
+.bryan-cal-day.selected{
     background-color: #D4AF37;
+    border-color: #D4AF37;
     color: #09140e;
-    font-size: 15px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background-color 0.25s ease, color 0.25s ease;
 }
 
-.bryan-submit-btn:hover {
+.bryan-cal-dot{
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #D4AF37;
+}
+
+.bryan-cal-day.selected .bryan-cal-dot{
     background-color: #09140e;
-    color: #D4AF37;
 }
 
-.bryan-booking-msg {
-    margin-top: 16px;
+.bryan-cal-detail-date{
     color: #D4AF37;
+    font-size: 18px;
+    margin: 0 0 14px 0;
+}
+
+.bryan-cal-divider{
+    height: 1px;
+    background-color: rgba(212, 175, 55, 0.28);
+    margin-bottom: 20px;
+}
+
+.bryan-cal-empty-msg{
+    color: #cccccc;
     font-size: 14px;
     text-align: center;
+    padding: 45px 10px;
+    margin: 0;
+}
+
+.bryan-cal-session-list{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.bryan-cal-session-card{
+    background-color: #152B1E;
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 8px;
+    padding: 14px 16px;
+}
+
+.bryan-cal-session-top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.bryan-cal-session-time{
+    color: #f4d9b6;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.bryan-cal-session-meta{
+    color: #cccccc;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.bryan-cal-book-btn{
+    padding: 5px 16px;
+    font-size: 12px;
 }
