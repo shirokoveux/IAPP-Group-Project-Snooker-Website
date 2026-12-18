@@ -21,67 +21,48 @@
         filter: blur(6px);
     }
     </style>
-    <link href="Shehab-Events.css" rel="stylesheet" type="text/css" />
-    <link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&display=swap" rel="stylesheet">
+    <link href="Homepage.css" rel="stylesheet" type="text/css" />
+    <link href="Shehab.css" rel="stylesheet" typs="text/css" />
     <title>Events</title>
 </head>
 
 <body>
-    <div id="header">
-        <a href="index.html" class="logo">
-            <img src="ASC Logo.png">
-        </a>
+<div id="header">
 
-        <div id="nav">
-            <a href="index.html">Home</a>
-            <div class="dropdown">
-                <a href="AboutUs.html">About Us</a>
-                <div class="dropdown-menu">
-                    <a href="Rules.html">Rules</a>
-                    <a href="Equipment.html">Equipments</a>
-                    <a href="Gallery.html">Gallery</a>
-                    <a href="FAQ.html">FAQ</a>
-                </div>
-            </div>
+    <a href="Homepage.html" class="logo">
+        <img src="ASC Logo.png">
+    </a>
 
-            <div class="dropdown">
-                <a href="Classes.html">Classes</a>
-                <div class="dropdown-menu">
-                    <a href="Levels.html">Levels</a>
-                    <a href="Timetable.html">Timetable</a>
-                    <a href="Booking.html">Booking</a>
-                </div>
-            </div>
+    <div id="nav">
 
-            <div class="dropdown">
-                <a href="Events.html">Events</a>
-                <div class="dropdown-menu">
-                    <a href="Announcements.html">Announcements</a>
-                    <a href="SubEvent1.html">Sub-event 1</a>
-                    <a href="SubEvent2.html">Sub-event 2</a>
-                    <a href="SubEvent3.html">Sub-event 3</a>
-                </div>
-            </div>
+        <a href="Homepage.html">Home</a>
 
-            <div class="dropdown">
-                <a href="Membership.html">Membership</a>
-                <div class="dropdown-menu">
-                    <a href="Registration.html">Registration Form</a>
-                </div>
-            </div>
-
-            <div class="dropdown">
-                <a href="ContactUs.html">Contact Us</a>
-                <div class="dropdown-menu">
-                    <a href="Enquiry.html">Enquiry</a>
-                    <a href="Feedback.html">Feedback</a>
-                </div>
+        <div class="dropdown">
+            <a href="AboutUs.html">About Us ▾</a>
+            <div class="dropdown-menu">
+                <a href="Rules.html">Rules</a>
+                <a href="Equipment.html">Equipments</a>
+                <a href="Gallery.html">Gallery</a>
             </div>
         </div>
-        <form id="searchForm" onsubmit="searchPage(event)">
-            <input type="text" id="searchInput" placeholder="Search pages...">
-            <button type="submit">Search</button>
-        </form>
+        <div class="dropdown">
+            <a href="Events.html">Events ▾</a>
+            <div class="dropdown-menu">
+                <a href="Timetable.html">Timetable</a>
+            </div>
+        </div>
+        <a href="Membership.html">Membership</a>
+        <div class="dropdown">
+            <a href="ContactUs.html">Contact Us ▾</a>
+            <div class="dropdown-menu">
+                <a href="Feedback.html">Feedback</a>
+            </div>
+        </div>
+    </div>
+
+    <a href="Registration.html" id="registerButton">Register</a>
+</div>
+
     </div>
     <section class="hero hero-blend">
     <div id="TitleText" style="text-align: center; margin-top: 60px; font-size: 80px; color: white;">
@@ -163,58 +144,12 @@
 
     </div>
 </section>
-<div id="footer" class="footer">
-    <div class="footer-column footer-brand">
-        <h2><span class="gold">●</span> APU SNOOKER CLUB</h2>
-        <p>
-            Snooker | Community | Sports
-        </p>
-        <p>
-            Bringing students together through
-            passion, friendship and the game
-            of snooker.
-        </p>
-    </div>
 
-    <div class="footer-column">
-        <h3>QUICK LINKS</h3>
-        <a href="index.html">Home</a>
-        <a href="AboutUs.html">About Us</a>
-        <a href="Membership.html">Membership</a>
-        <a href="Events.html">Events</a>
-        <a href="Announcements.html">Announcements</a>
-    </div>
-
-    <div class="footer-column">
-        <h3>CLUB</h3>
-        <a href="Membership.html">Join Us</a>
-        <a href="Members.html">Members</a>
-        <a href="Classes.html">Classes</a>
-        <a href="Shop.html">Shop</a>
-        <a href="FAQ.html">FAQ</a>
-    </div>
-
-    <div class="footer-column">
-        <h3>CONTACT</h3>
-        <p>
-            <span class="gold">✉</span>
-            <a href="ContactUs.html">Contact Us</a>
-        </p>
-        <p>
-            <span class="gold">◆</span>
-            Asia Pacific University
-        </p>
-        <p>
-            <span class="gold">●</span>
-            Kuala Lumpur, Malaysia
-        </p>
-    </div>
+<div id="footer">
+    <h3>APU SNOOKER CLUB</h3>
+    <p>Break Your Limits | © 2026 APU Snooker Club</p>
 </div>
-<div class="footer-bottom">
-    <p>Break Your Limits</p>
-    <p>© 2026 APU Snooker Club. All Rights Reserved.</p>
-    <br>
-</div>
+
 <script>
 document.querySelectorAll('.about-image[data-photos]').forEach(box => {
     const photos = box.dataset.photos.split(',').map(name => name.trim());
@@ -257,3 +192,4 @@ document.querySelectorAll('.about-image[data-photos]').forEach(box => {
 </script>
 </body>
 </html>
+<!--Code was made with love by Shehab Ahmed--!>
