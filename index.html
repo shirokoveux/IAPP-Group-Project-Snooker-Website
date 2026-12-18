@@ -3,67 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Index</title>
+    <title>Homepage</title>
     <link href="Homepage.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
-<div id="container">
-    <div id="header">
-        <a href="index.html" class="logo">
-            <img src="ASC Logo.png">
-        </a>
+<div id="header">
 
-        <div id="nav">
-            <a href="index.html">Home</a>
-            <div class="dropdown">
-                <a href="AboutUs.html">About Us</a>
-                <div class="dropdown-menu">
-                    <a href="Rules.html">Rules</a>
-                    <a href="Equipment.html">Equipments</a>
-                    <a href="Gallery.html">Gallery</a>
-                    <a href="FAQ.html">FAQ</a>
-                </div>
-            </div>
+    <a href="Homepage.html" class="logo">
+        <img src="ASC Logo.png">
+    </a>
 
-            <div class="dropdown">
-                <a href="Classes.html">Classes</a>
-                <div class="dropdown-menu">
-                    <a href="Levels.html">Levels</a>
-                    <a href="Timetable.html">Timetable</a>
-                    <a href="Booking.html">Booking</a>
-                </div>
-            </div>
+    <div id="nav">
 
-            <div class="dropdown">
-                <a href="Events.html">Events</a>
-                <div class="dropdown-menu">
-                    <a href="Announcements.html">Announcements</a>
-                    <a href="SubEvent1.html">Sub-event 1</a>
-                    <a href="SubEvent2.html">Sub-event 2</a>
-                    <a href="SubEvent3.html">Sub-event 3</a>
-                </div>
-            </div>
+        <a href="Homepage.html">Home</a>
 
-            <div class="dropdown">
-                <a href="Membership.html">Membership</a>
-                <div class="dropdown-menu">
-                    <a href="Registration.html">Registration Form</a>
-                </div>
-            </div>
-
-            <div class="dropdown">
-                <a href="ContactUs.html">Contact Us</a>
-                <div class="dropdown-menu">
-                    <a href="Enquiry.html">Enquiry</a>
-                    <a href="Feedback.html">Feedback</a>
-                </div>
+        <div class="dropdown">
+            <a href="AboutUs.html">About Us ▾</a>
+            <div class="dropdown-menu">
+                <a href="Rules.html">Rules</a>
+                <a href="Equipment.html">Equipments</a>
+                <a href="Gallery.html">Gallery</a>
             </div>
         </div>
-        <form id="searchForm" onsubmit="searchPage(event)">
-            <input type="text" id="searchInput" placeholder="Search pages...">
-            <button type="submit">Search</button>
-        </form>
+        <div class="dropdown">
+            <a href="Events.html">Events ▾</a>
+            <div class="dropdown-menu">
+                <a href="Timetable.html">Timetable</a>
+            </div>
+        </div>
+        <a href="Membership.html">Membership</a>
+        <div class="dropdown">
+            <a href="ContactUs.html">Contact Us ▾</a>
+            <div class="dropdown-menu">
+                <a href="Feedback.html">Feedback</a>
+            </div>
+        </div>
     </div>
+
+    <a href="Registration.html" id="registerButton">Register</a>
+</div>
     
         <div id="content">
             <div class="homepage">
@@ -100,7 +78,7 @@
                 <div class="card slide-up">
                     <h3 style="color:#cccccc" >About Us</h3>
                     <p style="color:#cccccc">
-                         Learn more about our cluband our activities.
+                         Learn more about us.
                     </p>
 
                     <a href="AboutUs.html">Learn More</a>
@@ -111,7 +89,7 @@
                     <h3 style="color:#cccccc">Events</h3>
                     <p style="color:#cccccc">
                         Find out about our upcoming
-                        snooker events.
+                        events.
                     </p>
                     
                     <a href="Events.html">View Events</a>
@@ -121,74 +99,27 @@
                     
                     <h3 style="color:#cccccc">Membership</h3>
                     <p style="color:#cccccc">
-                        Explore our membership plans
-                        and benefits.
+                        Explore our gallery
                     </p>
-                    <a href="Membership.html">View Membership</a>
+                    <a href="Membership.html">View Gallery</a>
                 </div>
             </div>
         </div>
     </div>
 
-<div id="footer" class="footer">
-    <div class="footer-column footer-brand">
-        <h2><span class="gold">●</span> APU SNOOKER CLUB</h2>
-        <p>
-            Snooker | Community | Sports
-        </p>
-        <p>
-            Bringing students together through
-            passion, friendship and the game
-            of snooker.
-        </p>
-    </div>
-
-    <div class="footer-column">
-        <h3>QUICK LINKS</h3>
-        <a href="index.html">Home</a>
-        <a href="AboutUs.html">About Us</a>
-        <a href="Membership.html">Membership</a>
-        <a href="Events.html">Events</a>
-        <a href="Announcements.html">Announcements</a>
-    </div>
-
-    <div class="footer-column">
-        <h3>CLUB</h3>
-        <a href="Membership.html">Join Us</a>
-        <a href="Members.html">Members</a>
-        <a href="Classes.html">Classes</a>
-        <a href="Shop.html">Shop</a>
-        <a href="FAQ.html">FAQ</a>
-    </div>
-
-    <div class="footer-column">
-        <h3>CONTACT</h3>
-        <p>
-            <span class="gold">✉</span>
-            <a href="ContactUs.html">Contact Us</a>
-        </p>
-        <p>
-            <span class="gold">◆</span>
-            Asia Pacific University
-        </p>
-        <p>
-            <span class="gold">●</span>
-            Kuala Lumpur, Malaysia
-        </p>
-    </div>
+<div id="footer">
+    <h3>APU SNOOKER CLUB</h3>
+    <p>Break Your Limits | © 2026 APU Snooker Club</p>
 </div>
-<div class="footer-bottom">
-    <p>Break Your Limits</p>
-    <p>© 2026 APU Snooker Club. All Rights Reserved.</p>
-</div>
+
 <script>
         window.addEventListener("DOMContentLoaded", function () {
             const heroItems = document.querySelectorAll(".homepage .slide-up, .introduction .slide-up");
 
-            heroItems.forEach(function (el, index) {
+            heroItems.forEach(function (el, Homepage) {
                 setTimeout(function () {
                     el.classList.add("is-visible");
-                }, index * 200);
+                }, Homepage * 200);
             });
         });
     </script>
