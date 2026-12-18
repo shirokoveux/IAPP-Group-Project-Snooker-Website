@@ -114,15 +114,26 @@
 </div>
 
 <script>
-        window.addEventListener("DOMContentLoaded", function () {
-            const heroItems = document.querySelectorAll(".homepage .slide-up, .introduction .slide-up");
+window.addEventListener("DOMContentLoaded", function () {
+    const heroItems = document.querySelectorAll(
+        ".index .slide-up, .introduction .slide-up"
+    );
 
-            heroItems.forEach(function (el, index) {
-                setTimeout(function () {
-                    el.classList.add("is-visible");
-                }, index * 200);
-            });
+    // Accessibility: disable animation if user prefers reduced motion
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        heroItems.forEach(function (el) {
+            el.classList.add("is-visible");
         });
-    </script>
+        return;
+    }
+
+    // Animate elements one by one
+    heroItems.forEach(function (el, index) {
+        setTimeout(function () {
+            el.classList.add("is-visible");
+        }, index * 200);
+    });
+});
+</script>
 </body>
 </html>
