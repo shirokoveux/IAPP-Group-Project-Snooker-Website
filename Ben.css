@@ -473,8 +473,12 @@
     transition: transform 0.3s;
 }
 
-.faq-item:hover .faq-question span{
-    transform: rotate(180deg);
+.faq-item.active .faq-answer{
+  display: block;
+}
+
+.faq-item.active .faq-question span{
+  transform: rotate(180deg);
 }
 
 /*FAQ ANSWERS*/
@@ -488,11 +492,6 @@
     color: #344638;
     font-size: 14px;
     line-height: 1.7;
-}
-
-/*SHOW ANSWER WHEN HOVER*/
-.faq-item:hover .faq-answer{
-    display: block;
 }
 
 /*CONTACT US*/
