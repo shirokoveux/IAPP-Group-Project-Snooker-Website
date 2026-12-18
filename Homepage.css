@@ -18,18 +18,18 @@ body{
 }
 
 /*Header*/
-#header{
+#header {
     background-color: #152B1E;
     height: 80px;
     display: flex;
     align-items: center;
     padding: 0 30px;
-    gap: 20px;
+    gap: 25px;
     border-bottom: 1px solid #D4AF37;
 }
 
 /*Logo*/
-.logo img{
+.logo img {
     height: 45px;
 }
 
@@ -39,15 +39,16 @@ body{
     align-items: center;
     justify-content: flex-end;
     flex: 1;
-    gap: 18px;
+    gap: 25px;
     white-space: nowrap;
 }
 
+/*Navigation Links*/
 #nav a{
     font-family: Verdana, sans-serif;
     color: #D4AF37;
     text-decoration: none;
-    font-size: 15px;
+    font-size: 14px;
     font-weight: bold;
 }
 
@@ -56,77 +57,51 @@ body{
 }
 
 /*Dropdown*/
-.dropdown {
+.dropdown{
     position: relative;
 }
 
+/*Dropdown Menu*/
 .dropdown-menu{
     display: none;
     position: absolute;
     top: 100%;
     left: 0;
     background-color: #152B1E;
-    min-width: 180px;
+    min-width: 160px;
     border: 1px solid #D4AF37;
     z-index: 10;
+    padding: 5px 0;
 }
 
+/*Dropdown Links*/
 .dropdown-menu a{
     display: block;
-    padding: 12px;
+    padding: 12px 15px;
 }
 
-.dropdown-menu a:hover{
-    background-color: #D4AF37;
-    color: #152B1E;
-}
-
-/*Show Dropdown*/
-.dropdown:hover .dropdown-menu{
+/*Dropdown Hover*/
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu{
     display: block;
 }
 
-/*Search Bar*/
-#searchForm{
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    flex-shrink: 0;
-}
-
-#searchInput{
-    width: 140px;
-    height: 32px;
-    padding: 0 10px;
-    border: 1px solid #D4AF37;
-    border-radius: 4px;
-    outline: none;
-    font-family: Verdana, sans-serif;
-    font-size: 12px;
-}
-
-#searchForm button{
-    height: 34px;
-    padding: 0 12px;
+/*Register Button*/
+#registerButton{
     background-color: #D4AF37;
     color: #152B1E;
-    border: none;
+    padding: 11px 18px;
     border-radius: 4px;
+    text-decoration: none;
     font-family: Verdana, sans-serif;
-    font-size: 12px;
+    font-size: 13px;
     font-weight: bold;
-    cursor: pointer;
+    white-space: nowrap;
 }
 
-#searchForm button:hover{
+#registerButton:hover{
     background-color: white;
-}
-
-/*Content*/
-#content{
-    display: block;
-    width: 100%;
-    flex: 1;
+    color: #152B1E;
 }
 
 /*Homepage*/
@@ -239,92 +214,23 @@ body{
 }
 
 /*Footer*/
-.footer{
+#footer{
     background-color: #050505;
     color: white;
-    border-top: 1px solid #292929;
-    padding: 60px 7% 20px;
-    display: grid;
-    grid-template-columns: 1.3fr 1fr 1fr 1fr;
-    gap: 40px;
-}
-
-.footer-column h2{
-    font-family: Impact, sans-serif;
-    font-size: 24px;
-    letter-spacing: 1px;
-}
-
-.footer-column h2 span{
-    color: #D4AF37;
-}
-
-.footer-column h3{
-    color: #D4AF37;
-    font-size: 13px;
-    letter-spacing: 2px;
-    margin-bottom: 25px;
-}
-
-.footer-column p,
-.footer-column a{
-    color: #999;
-    font-size: 12px;
-    line-height: 1.9;
-    text-decoration: none;
-}
-
-.footer-column a{
-    display: block;
-    margin-bottom: 8px;
-}
-
-.footer-column a:hover{
-    color: #D4AF37;
-}
-
-.footer-about p{
-    max-width: 280px;
-}
-
-.footer-bottom{
-    background-color: #050505;
-    border-top: 1px solid #292929;
     text-align: center;
-    padding-top: 20px;
-    margin-top: 0;
+    padding: 12px 0;
+    border-top: 1px solid #292929;
 }
 
-.footer-bottom p{
-    color: #666;
+#footer h3{
+    font-family: Impact, sans-serif;
+    font-size: 16px;
+    letter-spacing: 1px;
+    margin: 0 0 5px;
+}
+
+#footer p{
+    color: #999;
     font-size: 11px;
-}
-
-/*General Links*/
-a{
-    text-decoration: none;
-    color: #D4AF37;
-}
-
-a:hover{
-    color: #D4AF37;
-}
-
-/*Font*/
-.bbh-hegarty-regular{
-    font-family: "BBH Hegarty", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-}
-
-/*Slide Up Animation*/
-.slide-up{
-    opacity: 0;
-    transform: translateY(25px);
-    transition: opacity 0.7s ease-out, transform 0.7s ease-out;
-}
-
-.slide-up.is-visible{
-    opacity: 1;
-    transform: translateY(0);
+    margin: 0;
 }
